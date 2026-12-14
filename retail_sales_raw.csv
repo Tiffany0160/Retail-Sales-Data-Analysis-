@@ -1,0 +1,1201 @@
+OrderID,OrderDate,CustomerID,ProductID,ProductName,Category,Quantity,UnitPrice_ZAR,DiscountRate,UnitCost_ZAR,Revenue_ZAR,Profit_ZAR,Region,SalesChannel
+ORD00001,2025-11-24,C0045,P002,Wireless Mouse,Electronics,1,238.93,0.0,178.92,238.93,60.01,Free State,In-store
+ORD00002,2025-01-17,C0215,P001,Laptop,Electronics,1,12704.04,0.0,8912.34,12704.04,3791.7,Western Cape,In-store
+ORD00003,2025-10-29,C0175,P005,Office Chair,Furniture,3,2937.01,0.0,2168.97,8811.03,2304.12,KwaZulu-Natal,Online
+ORD00004,2025-04-21,C0136,P006,Desk,Furniture,1,4105.23,0.0,2639.12,4105.23,1466.11,Gauteng,In-store
+ORD00005,2025-10-02,C0186,P002,Wireless Mouse,Electronics,5,252.08,0.0,195.09,1260.4,284.95,Free State,Online
+ORD00006,2025-12-27,C0120,P002,Wireless Mouse,Electronics,1,241.58,0.0,138.07,241.58,103.51,Gauteng,In-store
+ORD00007,2025-05-23,C0137,P008,Printer Paper,Stationery,2,107.72,0.0,65.34,215.44,84.76,Gauteng,Online
+ORD00008,2025-10-01,C0113,P012,Desk Lamp,Furniture,1,500.86,0.0,400.62,500.86,100.24,KwaZulu-Natal,Online
+ORD00009,2025-04-28,C0162,P001,Laptop,Electronics,3,11632.38,0.0,9265.73,34897.14,7099.95,Western Cape,In-store
+ORD00010,2025-07-22,C0135,P011,Headphones,Electronics,2,911.49,0.0,639.47,1822.98,544.04,Free State,In-store
+ORD00011,2025-10-26,C0025,P007,Notebook Pack,Stationery,1,80.08,0.2,54.71,64.06,9.35,Gauteng,Online
+ORD00012,2025-11-18,C0240,P003,Keyboard,Electronics,3,418.57,0.0,273.34,1255.71,435.69,Free State,In-store
+ORD00013,2025-10-11,C0175,P001,Laptop,Electronics,2,13269.58,0.0,9988.5,26539.16,6562.16,Gauteng,In-store
+ORD00014,2025-08-11,C0257,P003,Keyboard,Electronics,2,477.06,0.2,296.31,763.3,170.68,Western Cape,Online
+ORD00015,2025-11-17,C0083,P005,Office Chair,Furniture,3,2665.11,0.0,1734.87,7995.33,2790.72,Free State,Online
+ORD00016,2025-11-03,C0158,P006,Desk,Furniture,2,4107.92,0.0,3352.21,8215.84,1511.42,Western Cape,Online
+ORD00017,2025-05-04,C0065,P010,Backpack,Accessories,4,648.54,0.0,368.82,2594.16,1118.88,Western Cape,In-store
+ORD00018,2025-10-09,C0103,P003,Keyboard,Electronics,1,444.47,0.15,269.88,377.8,107.92,,In-store
+ORD00019,2025-12-10,C0033,P011,Headphones,Electronics,1,942.63,0.15,581.54,801.24,219.7,KwaZulu-Natal,Online
+ORD00020,2025-10-29,C0118,P009,Water Bottle,Accessories,1,167.64,0.0,120.77,167.64,46.87,Gauteng,Online
+ORD00021,2025-06-19,C0243,P002,Wireless Mouse,Electronics,2,249.42,0.0,173.49,498.84,151.86,Western Cape,In-store
+ORD00022,2025-07-28,C0028,P004,Monitor,Electronics,1,3125.4,0.05,2065.88,2969.13,903.25,Gauteng,Online
+ORD00023,2025-07-26,C0230,P012,Desk Lamp,Furniture,1,499.09,0.15,300.13,424.23,124.1,Western Cape,In-store
+ORD00024,2025-04-04,C0051,P005,Office Chair,Furniture,2,2609.77,0.15,2004.74,4436.61,427.13,Gauteng,Online
+ORD00025,2025-02-17,C0031,P004,Monitor,Electronics,1,3053.44,0.0,2010.02,3053.44,1043.42,Western Cape,In-store
+ORD00026,2025-01-02,C0250,P007,Notebook Pack,Stationery,1,84.39,0.1,56.05,75.95,19.9,Western Cape,Online
+ORD00027,2025-06-01,C0030,P004,Monitor,Electronics,5,3221.6,0.05,2422.49,15302.6,3190.15,Gauteng,In-store
+ORD00028,2025-09-15,C0035,P009,Water Bottle,Accessories,1,167.91,0.2,100.78,134.33,33.55,Western Cape,In-store
+ORD00029,2025-03-03,C0162,P010,Backpack,Accessories,1,662.42,0.05,439.31,629.3,189.99,KwaZulu-Natal,Online
+ORD00030,2025-12-09,C0235,P012,Desk Lamp,Furniture,1,489.29,0.0,354.39,489.29,134.9,KwaZulu-Natal,Online
+ORD00031,2025-01-05,C0260,P008,Printer Paper,Stationery,2,102.96,0.05,71.57,195.62,52.48,KwaZulu-Natal,Online
+ORD00032,2025-06-28,C0155,P002,Wireless Mouse,Electronics,3,236.31,0.0,183.17,708.93,159.42,Free State,Online
+ORD00033,2025-12-08,C0060,P009,Water Bottle,Accessories,1,192.64,0.05,112.94,183.01,70.07,Gauteng,Online
+ORD00034,2025-05-20,C0136,P005,Office Chair,Furniture,2,2667.21,0.1,1923.71,4800.98,953.56,Free State,In-store
+ORD00035,2025-05-09,C0067,P001,Laptop,Electronics,1,12053.36,0.0,6640.89,12053.36,5412.47,KwaZulu-Natal,Online
+ORD00036,2025-08-15,C0077,P009,Water Bottle,Accessories,2,168.82,0.05,135.93,320.76,48.9,Free State,Online
+ORD00037,2025-07-09,C0021,P010,Backpack,Accessories,2,602.35,0.0,390.6,1204.7,423.5,KwaZulu-Natal,Online
+ORD00038,2025-12-16,C0080,P004,Monitor,Electronics,2,3230.66,0.0,2539.86,6461.32,1381.6,Western Cape,Online
+ORD00039,2025-04-01,C0128,P007,Notebook Pack,Stationery,1,82.72,0.1,66.29,74.45,8.16,KwaZulu-Natal,Online
+ORD00040,2025-12-26,C0236,P002,Wireless Mouse,Electronics,1,248.83,0.0,150.26,248.83,98.57,KwaZulu-Natal,In-store
+ORD00041,2025-04-27,C0143,P004,Monitor,Electronics,1,3112.07,0.0,2437.92,3112.07,674.15,KwaZulu-Natal,In-store
+ORD00042,2025-12-14,C0136,P009,Water Bottle,Accessories,1,190.86,0.0,118.43,190.86,72.43,Gauteng,Online
+ORD00043,2025-11-02,C0060,P007,Notebook Pack,Stationery,1,84.13,0.1,68.63,75.72,7.09,Eastern Cape,Online
+ORD00044,2025-05-11,C0101,P001,Laptop,Electronics,2,13351.15,0.0,9284.15,26702.3,8134.0,KwaZulu-Natal,In-store
+ORD00045,2025-02-05,C0154,P011,Headphones,Electronics,4,974.83,0.05,568.96,3704.35,1428.51,Free State,In-store
+ORD00046,2025-12-08,C0195,P007,Notebook Pack,Stationery,1,85.74,0.05,51.6,81.45,29.85,Western Cape,In-store
+ORD00047,2025-07-27,C0165,P009,Water Bottle,Accessories,3,171.65,0.0,130.82,514.95,122.49,Eastern Cape,In-store
+ORD00048,2025-08-15,C0087,P011,Headphones,Electronics,1,1010.98,0.0,773.33,1010.98,237.65,Gauteng,In-store
+ORD00049,2025-09-21,C0159,P011,Headphones,Electronics,2,998.4,0.0,751.6,1996.8,493.6,Western Cape,Online
+ORD00050,2025-03-17,C0234,P001,Laptop,Electronics,1,12722.55,0.2,9637.23,10178.04,540.81,Eastern Cape,Online
+ORD00051,2025-12-23,C0055,P007,Notebook Pack,Stationery,2,87.12,0.0,48.05,174.24,78.14,Eastern Cape,Online
+ORD00052,2025-04-01,C0234,P012,Desk Lamp,Furniture,2,499.13,0.0,388.85,998.26,220.56,Western Cape,In-store
+ORD00053,2025-12-08,C0259,P009,Water Bottle,Accessories,5,192.96,0.05,152.57,916.56,153.71,Eastern Cape,In-store
+ORD00054,2025-03-23,C0142,P012,Desk Lamp,Furniture,3,540.95,0.0,420.19,1622.85,362.28,Free State,In-store
+ORD00055,2025-11-17,C0164,P004,Monitor,Electronics,1,3090.29,0.0,1926.37,3090.29,1163.92,Free State,Online
+ORD00056,2025-03-12,C0209,P003,Keyboard,Electronics,1,464.86,0.05,263.73,441.62,177.89,KwaZulu-Natal,In-store
+ORD00057,2025-08-01,C0011,P001,Laptop,Electronics,1,13309.68,0.0,9419.28,13309.68,3890.4,Free State,In-store
+ORD00058,2025-09-02,C0215,P001,Laptop,Electronics,4,12279.97,0.0,9710.3,49119.88,10278.68,Free State,Online
+ORD00059,2025-09-07,C0208,P004,Monitor,Electronics,1,3143.09,0.0,2296.33,3143.09,846.76,Western Cape,In-store
+ORD00060,2025-03-07,C0043,P010,Backpack,Accessories,2,659.56,0.15,480.83,1121.25,159.59,Eastern Cape,Online
+ORD00061,2025-08-25,C0195,P003,Keyboard,Electronics,1,429.24,0.0,273.96,429.24,155.28,KwaZulu-Natal,In-store
+ORD00062,2025-05-10,C0115,P002,Wireless Mouse,Electronics,2,232.08,0.1,187.29,417.74,43.16,Gauteng,Online
+ORD00063,2025-01-16,C0059,P004,Monitor,Electronics,1,3022.02,0.0,1765.1,3022.02,1256.92,Free State,Online
+ORD00064,2025-08-27,C0059,P012,Desk Lamp,Furniture,1,528.81,0.0,428.45,528.81,100.36,Western Cape,In-store
+ORD00065,2025-02-25,C0204,P010,,Accessories,1,668.44,0.0,540.57,668.44,127.87,Western Cape,Online
+ORD00066,2025-10-31,C0062,P012,Desk Lamp,Furniture,3,536.41,0.0,338.7,1609.23,593.13,Free State,Online
+ORD00067,2025-06-27,C0216,P009,Water Bottle,Accessories,1,180.17,0.0,115.69,180.17,64.48,Eastern Cape,Online
+ORD00068,2025-08-10,C0139,P006,Desk,Furniture,2,4339.31,0.1,2896.84,7810.76,2017.08,Free State,In-store
+ORD00069,2025-08-27,C0045,P007,Notebook Pack,Stationery,3,82.58,0.05,50.89,235.35,82.68,KwaZulu-Natal,In-store
+ORD00070,2025-05-05,C0167,P008,Printer Paper,Stationery,2,107.12,0.05,73.21,203.53,57.11,Western Cape,In-store
+ORD00071,2025-04-19,C0142,P006,Desk,Furniture,3,4455.58,0.0,3294.1,13366.74,3484.44,Free State,Online
+ORD00072,2025-09-22,C0244,P004,Monitor,Electronics,1,3194.15,0.1,2410.64,2874.74,464.1,Eastern Cape,In-store
+ORD00073,2025-01-09,C0189,P002,Wireless Mouse,Electronics,1,239.73,0.0,174.83,239.73,64.9,Eastern Cape,In-store
+ORD00074,2025-08-06,C0119,P012,Desk Lamp,Furniture,2,516.15,0.0,326.61,1032.3,379.08,Gauteng,Online
+ORD00075,2025-06-11,C0248,P002,Wireless Mouse,Electronics,3,257.61,0.2,155.01,618.26,153.23,KwaZulu-Natal,In-store
+ORD00076,2025-02-21,C0065,P004,Monitor,Electronics,1,3098.76,0.0,2296.69,3098.76,802.07,KwaZulu-Natal,Online
+ORD00077,2025-01-28,C0053,P009,Water Bottle,Accessories,1,183.97,0.15,138.58,156.37,17.79,Gauteng,In-store
+ORD00078,2025-08-29,C0245,P008,Printer Paper,Stationery,1,102.1,0.0,82.1,102.1,20.0,Gauteng,Online
+ORD00079,2025-07-25,C0156,P008,Printer Paper,Stationery,1,102.14,0.05,60.29,97.03,36.74,Gauteng,Online
+ORD00080,2025-03-02,C0195,P009,Water Bottle,Accessories,3,188.37,0.05,115.08,536.85,191.61,Eastern Cape,In-store
+ORD00081,2025-06-02,C0051,P010,Backpack,Accessories,5,662.59,0.0,473.49,3312.95,945.5,Western Cape,Online
+ORD00082,2025-05-16,C0210,P011,Headphones,Electronics,1,957.9,0.0,567.33,957.9,390.57,Eastern Cape,In-store
+ORD00083,2025-05-30,C0120,P001,Laptop,Electronics,1,12905.98,0.1,8680.41,11615.38,2934.97,KwaZulu-Natal,Online
+ORD00084,2025-08-06,C0037,P002,Wireless Mouse,Electronics,2,266.34,0.05,205.93,506.05,94.19,Gauteng,Online
+ORD00085,2025-06-07,C0156,P010,Backpack,Accessories,3,628.02,0.05,366.5,1789.86,690.36,Eastern Cape,In-store
+ORD00086,2025-09-14,C0166,P009,Water Bottle,Accessories,2,166.75,0.0,111.16,333.5,111.18,Free State,In-store
+ORD00087,2025-01-14,C0011,P002,Wireless Mouse,Electronics,1,264.42,0.05,187.35,251.2,63.85,KwaZulu-Natal,Online
+ORD00088,2025-03-31,C0224,P008,Printer Paper,Stationery,2,106.1,0.0,86.91,212.2,38.38,Eastern Cape,Online
+ORD00089,2025-08-29,C0211,P006,Desk,Furniture,1,3934.29,0.0,2334.7,3934.29,1599.59,Eastern Cape,In-store
+ORD00090,2025-12-06,C0166,P007,Notebook Pack,Stationery,3,84.39,0.05,53.58,240.51,79.77,Gauteng,In-store
+ORD00091,2025-09-21,C0186,P001,Laptop,Electronics,2,12326.5,0.0,7403.88,24653.0,9845.24,Free State,In-store
+ORD00092,2025-11-17,C0225,P008,Printer Paper,Stationery,3,110.87,0.0,88.75,332.61,66.36,Eastern Cape,Online
+ORD00093,2025-01-15,C0209,P011,Headphones,Electronics,2,898.07,0.0,627.51,1796.14,541.12,Gauteng,Online
+ORD00094,2025-02-28,C0150,P008,Printer Paper,Stationery,4,103.91,0.05,83.32,394.86,61.58,Free State,In-store
+ORD00095,2025-08-01,C0070,P008,Printer Paper,Stationery,5,110.9,0.0,72.48,554.5,192.1,Gauteng,In-store
+ORD00096,2025-08-01,C0153,P006,Desk,Furniture,4,4415.41,0.0,2765.67,17661.64,6598.96,Free State,In-store
+ORD00097,2025-03-18,C0234,P008,Printer Paper,Stationery,2,110.91,0.0,77.27,221.82,67.28,KwaZulu-Natal,Online
+ORD00098,2025-12-24,C0243,P004,Monitor,Electronics,2,3341.08,0.0,1876.97,6682.16,2928.22,Eastern Cape,In-store
+ORD00099,2025-12-06,C0170,P011,Headphones,Electronics,5,879.63,0.0,603.09,4398.15,1382.7,Gauteng,In-store
+ORD00100,2025-02-21,C0080,P009,Water Bottle,Accessories,4,169.75,0.0,133.28,679.0,145.88,Gauteng,In-store
+ORD00101,2025-05-16,C0195,P006,Desk,Furniture,2,3917.97,0.0,2502.46,7835.94,2831.02,KwaZulu-Natal,In-store
+ORD00102,2025-10-05,C0117,P001,Laptop,Electronics,2,12868.8,0.0,8076.36,25737.6,9584.88,Gauteng,In-store
+ORD00103,2025-02-20,C0015,P011,Headphones,Electronics,2,899.29,0.0,567.32,1798.58,663.94,Gauteng,In-store
+ORD00104,2025-01-29,C0093,P005,Office Chair,Furniture,1,2685.4,,1775.73,2685.4,909.67,Western Cape,Online
+ORD00105,2025-02-10,C0074,P010,Backpack,Accessories,3,623.05,0.05,496.24,1775.69,286.97,Western Cape,In-store
+ORD00106,2025-11-23,C0148,P005,Office Chair,Furniture,2,2978.71,0.05,2012.47,5659.55,1634.61,Free State,Online
+ORD00107,2025-02-07,C0129,P008,Printer Paper,Stationery,4,106.47,0.2,86.21,340.7,-4.14,Eastern Cape,In-store
+ORD00108,2025-04-12,C0152,P007,Notebook Pack,Stationery,3,83.39,0.0,53.95,250.17,88.32,KwaZulu-Natal,Online
+ORD00109,2025-12-04,C0026,P007,Notebook Pack,Stationery,1,87.53,0.05,65.74,83.15,17.41,Free State,In-store
+ORD00110,2025-05-27,C0071,P004,Monitor,Electronics,2,3269.95,0.0,2346.65,6539.9,1846.6,Gauteng,Online
+ORD00111,2025-06-08,C0168,P008,Printer Paper,Stationery,1,103.51,0.0,82.35,103.51,21.16,Eastern Cape,Online
+ORD00112,2025-04-13,C0140,P003,Keyboard,Electronics,3,440.34,0.15,301.85,1122.87,217.32,Western Cape,In-store
+ORD00113,2025-09-04,C0073,P005,Office Chair,Furniture,3,2627.6,0.0,2128.31,7882.8,1497.87,Western Cape,In-store
+ORD00114,2025-10-13,C0189,P006,Desk,Furniture,1,4041.72,0.0,2357.81,4041.72,1683.91,KwaZulu-Natal,In-store
+ORD00115,2025-11-23,C0168,P006,Desk,Furniture,1,3880.82,0.0,3060.97,3880.82,819.85,Free State,Online
+ORD00116,2025-11-28,C0060,P002,Wireless Mouse,Electronics,2,258.04,0.0,187.16,516.08,141.76,Western Cape,Online
+ORD00117,2025-01-20,C0199,P005,Office Chair,Furniture,5,2681.19,0.0,1863.8,13405.95,4086.95,Eastern Cape,In-store
+ORD00118,2025-12-10,C0213,P012,Desk Lamp,Furniture,2,527.27,0.0,393.44,1054.54,267.66,Gauteng,In-store
+ORD00119,2025-11-12,C0228,P007,Notebook Pack,Stationery,4,87.59,0.0,53.31,350.36,137.12,Western Cape,In-store
+ORD00120,2025-02-20,C0142,P011,Headphones,Electronics,1,972.01,0.15,550.5,826.21,275.71,Western Cape,Online
+ORD00121,2025-08-21,C0171,P002,Wireless Mouse,Electronics,2,253.89,0.05,141.1,482.39,200.19,Western Cape,Online
+ORD00122,2025-10-17,C0120,P004,Monitor,Electronics,1,3050.06,0.1,1855.37,2745.05,889.68,KwaZulu-Natal,Online
+ORD00123,2025-11-02,C0090,P001,Laptop,Electronics,1,13475.05,0.2,9376.72,10780.04,1403.32,Gauteng,Online
+ORD00124,2025-03-09,C0136,P001,Laptop,Electronics,1,12677.71,0.1,7026.76,11409.94,4383.18,Gauteng,Online
+ORD00125,2025-08-04,C0056,P009,Water Bottle,Accessories,1,178.51,0.0,115.63,178.51,62.88,Eastern Cape,Online
+ORD00126,2025-11-11,C0016,P001,Laptop,Electronics,2,12817.81,0.15,8093.68,21790.28,5602.92,Gauteng,In-store
+ORD00127,2025-07-25,C0042,P007,Notebook Pack,Stationery,2,90.57,0.0,51.61,181.14,77.92,KwaZulu-Natal,Online
+ORD00128,2025-02-03,C0151,P003,Keyboard,Electronics,1,453.48,0.05,289.23,430.81,141.58,Eastern Cape,In-store
+ORD00129,2025-02-20,C0111,P012,Desk Lamp,Furniture,1,551.43,0.05,385.37,523.86,138.49,Eastern Cape,In-store
+ORD00130,2025-04-27,C0219,P007,Notebook Pack,Stationery,1,83.86,0.0,48.28,83.86,35.58,KwaZulu-Natal,In-store
+ORD00131,2025-07-11,C0222,P003,Keyboard,Electronics,2,420.57,0.0,241.01,841.14,359.12,Gauteng,In-store
+ORD00132,2025-03-08,C0211,P009,Water Bottle,Accessories,1,181.78,0.2,132.86,145.42,12.56,KwaZulu-Natal,In-store
+ORD00133,2025-01-27,C0247,P005,Office Chair,Furniture,2,2834.91,0.0,1722.04,5669.82,2225.74,Western Cape,Online
+ORD00134,2025-06-29,C0014,P009,Water Bottle,Accessories,1,182.13,0.1,139.87,163.92,24.05,Free State,In-store
+ORD00135,2025-01-15,C0093,P003,Keyboard,Electronics,1,480.35,0.1,309.72,432.32,122.6,Western Cape,In-store
+ORD00136,2025-02-05,C0193,P003,Keyboard,Electronics,3,420.61,0.2,291.58,1009.46,134.72,Eastern Cape,In-store
+ORD00137,2025-06-24,C0044,P003,Keyboard,Electronics,1,469.93,0.1,330.48,422.94,92.46,Gauteng,Online
+ORD00138,2025-03-22,C0227,P010,Backpack,Accessories,1,644.08,0.0,427.98,644.08,216.1,Eastern Cape,In-store
+ORD00139,2025-04-21,C0250,P009,Water Bottle,Accessories,1,173.76,0.0,127.4,173.76,46.36,Free State,In-store
+ORD00140,2025-01-24,C0109,P004,Monitor,Electronics,1,2947.94,0.05,1861.28,2800.54,939.26,Western Cape,In-store
+ORD00141,2025-05-29,C0118,P006,Desk,Furniture,1,4153.4,0.0,2429.24,4153.4,1724.16,Free State,In-store
+ORD00142,2025-02-06,C0161,P007,Notebook Pack,Stationery,3,78.45,0.0,62.66,235.35,47.37,Free State,In-store
+ORD00143,2025-10-21,C0167,P007,Notebook Pack,Stationery,2,79.77,0.0,44.32,159.54,70.9,Western Cape,In-store
+ORD00144,2025-12-20,C0041,P006,Desk,Furniture,1,4027.51,0.1,2855.49,3624.76,769.27,Eastern Cape,In-store
+ORD00145,2025-06-23,C0100,P004,Monitor,Electronics,1,3205.37,0.0,1861.64,3205.37,1343.73,KwaZulu-Natal,In-store
+ORD00146,2025-11-27,C0039,P003,Keyboard,Electronics,1,428.2,0.0,305.16,428.2,123.04,Western Cape,In-store
+ORD00147,2025-08-26,C0166,P010,Backpack,Accessories,3,694.11,0.0,487.55,2082.33,619.68,KwaZulu-Natal,Online
+ORD00148,2025-08-14,C0181,P002,Wireless Mouse,Electronics,2,261.85,0.05,185.83,497.52,125.86,Free State,Online
+ORD00149,2025-06-08,C0047,P008,Printer Paper,Stationery,2,115.84,0.0,66.11,231.68,99.46,Free State,In-store
+ORD00150,2025-08-25,C0097,P010,Backpack,Accessories,2,691.17,0.1,464.07,1244.11,315.97,KwaZulu-Natal,In-store
+ORD00151,2025-09-14,C0044,P003,Keyboard,Electronics,4,472.39,0.0,366.62,1889.56,423.08,Free State,Online
+ORD00152,2025-01-21,C0187,P004,Monitor,Electronics,2,3212.32,0.2,2295.68,5139.71,548.35,KwaZulu-Natal,In-store
+ORD00153,2025-07-18,C0172,P007,Notebook Pack,Stationery,3,78.91,0.05,56.84,224.89,54.37,Gauteng,In-store
+ORD00154,2025-02-18,C0077,P009,Water Bottle,Accessories,2,186.44,0.0,135.59,372.88,101.7,KwaZulu-Natal,Online
+ORD00155,2025-10-26,C0201,P011,Headphones,Electronics,1,1021.09,0.0,754.17,1021.09,266.92,Western Cape,Online
+ORD00156,2025-06-08,C0048,P009,Water Bottle,Accessories,1,189.02,0.1,138.16,170.12,31.96,Eastern Cape,In-store
+ORD00157,2025-01-10,C0099,P006,Desk,Furniture,1,4093.64,0.2,3098.32,3274.91,176.59,Western Cape,Online
+ORD00158,2025-03-21,C0020,P002,Wireless Mouse,Electronics,1,250.31,0.1,174.15,225.28,51.13,KwaZulu-Natal,Online
+ORD00159,2025-11-02,C0085,P007,Notebook Pack,Stationery,1,87.62,0.0,62.97,87.62,24.65,Eastern Cape,Online
+ORD00160,2025-07-30,C0230,P006,Desk,Furniture,2,4162.5,0.0,2609.6,8325.0,3105.8,Western Cape,Online
+ORD00161,2025-06-08,C0226,P008,Printer Paper,Stationery,4,113.14,0.0,79.65,452.56,133.96,Eastern Cape,In-store
+ORD00162,2025-07-15,C0071,P009,Water Bottle,Accessories,2,189.13,0.2,144.94,302.61,12.73,KwaZulu-Natal,Online
+ORD00163,2025-11-25,C0064,P008,Printer Paper,Stationery,3,103.01,0.05,80.18,293.58,53.04,KwaZulu-Natal,Online
+ORD00164,2025-03-24,C0114,P005,Office Chair,Furniture,1,2948.31,0.0,1694.58,2948.31,1253.73,Eastern Cape,In-store
+ORD00165,2025-01-14,C0192,P007,Notebook Pack,Stationery,1,81.41,0.0,66.64,81.41,14.77,Western Cape,Online
+ORD00166,2025-06-13,C0147,P002,Wireless Mouse,Electronics,3,261.66,0.05,153.63,745.73,284.84,Eastern Cape,Online
+ORD00167,2025-12-28,C0077,P008,Printer Paper,Stationery,1,102.59,0.0,63.51,102.59,39.08,Free State,In-store
+ORD00168,2025-02-26,C0235,P005,Office Chair,Furniture,1,2682.82,0.0,1938.38,2682.82,744.44,Gauteng,Online
+ORD00169,2025-09-13,C0150,P010,Backpack,Accessories,2,657.8,0.05,489.41,1249.82,271.0,Eastern Cape,Online
+ORD00170,2025-11-11,C0185,P006,Desk,Furniture,1,4310.46,0.0,2470.39,4310.46,1840.07,Gauteng,Online
+ORD00171,2025-07-19,C0183,P008,Printer Paper,Stationery,1,107.77,0.0,81.02,107.77,26.75,Gauteng,In-store
+ORD00172,2025-05-04,C0069,P012,Desk Lamp,Furniture,2,526.81,0.0,397.37,1053.62,258.88,Gauteng,In-store
+ORD00173,2025-10-07,C0246,P006,Desk,Furniture,3,4387.58,0.0,2963.58,13162.74,4272.0,Western Cape,Online
+ORD00174,2025-02-02,C0103,P012,Desk Lamp,Furniture,3,502.81,0.0,282.49,1508.43,660.96,Gauteng,In-store
+ORD00175,2025-06-08,C0098,P009,Water Bottle,Accessories,1,179.23,0.1,100.35,161.31,60.96,KwaZulu-Natal,In-store
+ORD00176,2025-01-25,C0226,P011,Headphones,Electronics,1,929.94,0.0,734.8,929.94,195.14,Eastern Cape,In-store
+ORD00177,2025-04-06,C0043,P008,Printer Paper,Stationery,2,115.23,0.0,71.67,230.46,87.12,Eastern Cape,Online
+ORD00178,2025-08-09,C0168,P010,Backpack,Accessories,5,628.55,0.0,363.11,3142.75,1327.2,KwaZulu-Natal,In-store
+ORD00179,2025-08-17,C0181,P010,Backpack,Accessories,2,644.17,0.0,432.06,1288.34,424.22,Free State,In-store
+ORD00180,2025-05-21,C0187,P011,Headphones,Electronics,5,885.41,0.15,639.38,3762.99,566.09,Free State,Online
+ORD00181,2025-01-16,C0121,P003,Keyboard,Electronics,3,445.55,0.05,260.24,1269.82,489.1,KwaZulu-Natal,In-store
+ORD00182,2025-07-16,C0228,P010,Backpack,Accessories,1,644.79,0.0,419.22,644.79,225.57,Gauteng,Online
+ORD00183,2025-09-29,C0096,P006,Desk,Furniture,1,4031.74,0.05,2340.95,3830.15,1489.2,Eastern Cape,In-store
+ORD00184,2025-10-15,C0147,P002,Wireless Mouse,Electronics,1,247.85,0.0,202.99,247.85,44.86,Eastern Cape,Online
+ORD00185,2025-03-04,C0045,P003,Keyboard,Electronics,3,478.7,0.0,320.82,1436.1,473.64,KwaZulu-Natal,In-store
+ORD00186,2025-12-30,C0090,P002,Wireless Mouse,Electronics,2,242.0,0.0,143.39,484.0,197.22,KwaZulu-Natal,Online
+ORD00187,2025-03-04,C0189,P004,Monitor,Electronics,3,3196.94,0.0,2069.83,9590.82,3381.33,Eastern Cape,Online
+ORD00188,2025-11-10,C0211,P002,Wireless Mouse,Electronics,1,258.68,0.0,175.71,258.68,82.97,Eastern Cape,Online
+ORD00189,2025-03-06,C0094,P006,Desk,Furniture,2,4321.03,0.0,2778.5,8642.06,3085.06,Western Cape,In-store
+ORD00190,2025-09-15,C0116,P001,Laptop,Electronics,3,12108.25,0.0,7189.04,36324.75,14757.63,KwaZulu-Natal,In-store
+ORD00191,2025-02-10,C0048,P005,Office Chair,Furniture,1,2698.95,0.2,1939.89,2159.16,219.27,Free State,Online
+ORD00192,2025-10-31,C0022,P010,Backpack,Accessories,1,672.95,0.05,480.07,639.3,159.23,Gauteng,Online
+ORD00193,2025-01-24,C0016,P011,Headphones,Electronics,3,906.04,0.0,638.28,2718.12,803.28,Eastern Cape,In-store
+ORD00194,2025-11-25,C0038,P005,Office Chair,Furniture,2,2882.88,0.1,1817.1,5189.18,1554.98,Gauteng,Online
+ORD00195,2025-08-14,C0164,P007,Notebook Pack,Stationery,2,86.45,0.0,54.84,172.9,63.22,KwaZulu-Natal,In-store
+ORD00196,2025-03-08,C0231,P006,Desk,Furniture,2,4026.45,0.0,2347.75,8052.9,3357.4,Western Cape,Online
+ORD00197,2025-02-19,C0082,P001,Laptop,Electronics,1,12730.75,0.0,7855.29,12730.75,4875.46,KwaZulu-Natal,In-store
+ORD00198,2025-04-08,C0012,P003,Keyboard,Electronics,2,449.91,0.0,284.93,899.82,329.96,Gauteng,In-store
+ORD00199,2025-09-16,C0254,P008,Printer Paper,Stationery,5,107.41,0.0,60.54,537.05,234.35,Free State,In-store
+ORD00200,2025-05-27,C0188,P009,Water Bottle,Accessories,1,169.46,0.0,105.3,169.46,64.16,Eastern Cape,In-store
+ORD00201,2025-01-24,C0198,P007,Notebook Pack,Stationery,1,83.13,0.05,52.2,78.97,26.77,Free State,In-store
+ORD00202,2025-10-09,C0050,P005,Office Chair,Furniture,3,2849.75,0.05,1666.36,8121.79,3122.71,Eastern Cape,In-store
+ORD00203,2025-06-23,C0257,P009,Water Bottle,Accessories,4,171.33,0.1,117.78,616.79,145.67,Gauteng,Online
+ORD00204,2025-01-20,C0072,P003,Keyboard,Electronics,2,451.39,0.1,266.42,812.5,279.66,KwaZulu-Natal,In-store
+ORD00205,2025-03-25,C0251,P007,Notebook Pack,Stationery,5,82.27,0.1,52.72,370.21,106.61,Free State,In-store
+ORD00206,2025-09-01,C0014,P001,Laptop,Electronics,1,13459.8,0.05,9524.15,12786.81,3262.66,Free State,In-store
+ORD00207,2025-05-16,C0246,P011,Headphones,Electronics,3,961.8,0.1,716.33,2596.86,447.87,Western Cape,In-store
+ORD00208,2025-03-17,C0226,P011,Headphones,Electronics,1,980.48,0.05,589.77,931.46,341.69,KwaZulu-Natal,In-store
+ORD00209,2025-03-19,C0032,P007,Notebook Pack,Stationery,2,88.74,0.0,70.86,177.48,35.76,Western Cape,Online
+ORD00210,2025-10-15,C0236,P006,Desk,Furniture,5,4117.23,0.0,3327.98,20586.15,3946.25,Free State,In-store
+ORD00211,2025-10-07,C0136,P006,Desk,Furniture,2,4321.46,0.15,3314.5,7346.48,717.48,Free State,In-store
+ORD00212,2025-04-09,C0148,P004,Monitor,Electronics,0,3426.04,0.0,2792.94,3426.04,633.1,Western Cape,In-store
+ORD00213,2025-06-12,C0063,P008,Printer Paper,Stationery,1,115.2,0.15,71.87,97.92,26.05,Free State,In-store
+ORD00214,2025-07-22,C0041,P006,Desk,Furniture,4,4059.18,0.1,2547.79,14613.05,4421.89,KwaZulu-Natal,In-store
+ORD00215,2025-12-02,C0140,P005,Office Chair,Furniture,3,2946.92,0.0,1836.54,8840.76,3331.14,Western Cape,Online
+ORD00216,2025-11-12,C0120,P012,Desk Lamp,Furniture,2,534.13,0.0,370.36,1068.26,327.54,Gauteng,Online
+ORD00217,2025-07-31,C0081,P006,Desk,Furniture,2,4381.95,0.0,2416.2,8763.9,3931.5,Eastern Cape,In-store
+ORD00218,2025-09-02,C0046,P011,Headphones,Electronics,1,922.82,0.2,668.48,738.26,69.78,Free State,Online
+ORD00219,2025-10-01,C0091,P012,Desk Lamp,Furniture,2,554.38,0.15,331.11,942.45,280.23,Gauteng,In-store
+ORD00220,2025-09-11,C0005,P003,Keyboard,Electronics,4,480.67,0.2,378.15,1538.14,25.54,KwaZulu-Natal,Online
+ORD00221,2025-06-21,C0069,P005,Office Chair,Furniture,2,2810.89,0.05,2220.88,5340.69,898.93,Free State,In-store
+ORD00222,2025-05-20,C0096,P004,Monitor,Electronics,3,3318.33,0.0,2405.91,9954.99,2737.26,Gauteng,In-store
+ORD00223,2025-06-01,C0208,P010,Backpack,Accessories,2,661.54,0.0,477.93,1323.08,367.22,Eastern Cape,In-store
+ORD00224,2025-02-14,C0128,P007,Notebook Pack,Stationery,2,80.11,0.0,51.06,160.22,58.1,Gauteng,In-store
+ORD00225,2025-07-16,C0006,P004,Monitor,Electronics,1,3112.77,0.0,2201.55,3112.77,911.22,KwaZulu-Natal,In-store
+ORD00226,2025-12-21,C0258,P004,Monitor,Electronics,1,3101.08,0.0,2045.05,3101.08,1056.03,KwaZulu-Natal,Online
+ORD00227,2025-11-24,C0233,P005,Office Chair,Furniture,1,3004.9,0.0,2040.65,3004.9,964.25,Free State,In-store
+ORD00228,2025-08-01,C0112,P012,Desk Lamp,Furniture,2,523.12,0.0,381.51,1046.24,283.22,Western Cape,Online
+ORD00229,2025-09-27,C0259,P008,Printer Paper,Stationery,2,117.34,0.0,68.09,234.68,98.5,Western Cape,Online
+ORD00230,2025-03-26,C0251,P006,Desk,Furniture,3,4321.16,0.0,3213.08,12963.48,3324.24,Gauteng,In-store
+ORD00231,2025-01-29,C0158,P008,Printer Paper,Stationery,1,111.12,0.0,77.88,111.12,33.24,Gauteng,In-store
+ORD00232,2025-05-11,C0033,P001,Laptop,Electronics,3,11590.58,0.05,7453.01,33033.15,10674.12,Free State,Online
+ORD00233,2025-02-05,C0216,P008,Printer Paper,Stationery,1,114.73,0.0,86.82,114.73,27.91,KwaZulu-Natal,In-store
+ORD00234,2025-08-18,C0179,P007,Notebook Pack,Stationery,1,87.2,0.05,60.66,82.84,22.18,Gauteng,Online
+ORD00235,2025-10-03,C0012,P007,Notebook Pack,Stationery,2,81.23,0.1,44.75,146.21,56.71,KwaZulu-Natal,In-store
+ORD00236,2025-12-11,C0178,P012,Desk Lamp,Furniture,2,546.9,0.0,337.34,1093.8,419.12,Western Cape,In-store
+ORD00237,2025-04-07,C0009,P012,Desk Lamp,Furniture,3,533.33,0.0,381.88,1599.99,454.35,Western Cape,Online
+ORD00238,2025-02-04,C0126,P002,Wireless Mouse,Electronics,2,256.88,0.0,201.78,513.76,110.2,Gauteng,In-store
+ORD00239,2025-08-13,C0149,P004,Monitor,Electronics,2,3341.34,0.1,1964.16,6014.41,2086.09,Western Cape,In-store
+ORD00240,2025-10-23,C0114,P010,Backpack,Accessories,3,622.64,0.1,489.76,1681.13,211.85,Eastern Cape,In-store
+ORD00241,2025-05-21,C0219,P001,Laptop,Electronics,2,12970.42,0.05,7747.05,24643.8,9149.7,Free State,In-store
+ORD00242,2025-01-25,C0214,P006,Desk,Furniture,4,4392.06,0.05,2793.61,16689.83,5515.39,Eastern Cape,Online
+ORD00243,2025-06-03,C0074,P007,Notebook Pack,Stationery,1,81.48,0.0,49.77,81.48,31.71,Eastern Cape,Online
+ORD00244,2025-10-15,C0105,P007,Notebook Pack,Stationery,5,80.02,0.05,49.26,380.09,133.79,KwaZulu-Natal,Online
+ORD00245,2025-08-19,C0021,P006,Desk,Furniture,1,3992.0,0.1,2484.96,3592.8,1107.84,Gauteng,Online
+ORD00246,2025-10-28,C0156,P012,Desk Lamp,Furniture,2,495.78,0.0,394.09,991.56,203.38,Gauteng,Online
+ORD00247,2025-04-08,C0105,P012,Desk Lamp,Furniture,1,518.25,0.2,318.98,414.6,95.62,Eastern Cape,Online
+ORD00248,2025-10-10,C0134,P006,Desk,Furniture,3,4222.61,0.0,2732.03,12667.83,4471.74,KwaZulu-Natal,In-store
+ORD00249,2025-08-27,C0105,P002,Wireless Mouse,Electronics,3,260.47,0.1,165.78,703.27,205.93,KwaZulu-Natal,In-store
+ORD00250,2025-07-31,C0214,P001,Laptop,Electronics,2,11791.85,0.0,7315.77,23583.7,8952.16,KwaZulu-Natal,Online
+ORD00251,2025-04-11,C0173,P006,Desk,Furniture,1,4029.13,0.05,2815.05,3827.67,1012.62,KwaZulu-Natal,In-store
+ORD00252,2025-11-25,C0251,P012,Desk Lamp,Furniture,2,544.54,0.0,324.38,1089.08,440.32,Western Cape,Online
+ORD00253,2025-09-26,C0004,P001,Laptop,Electronics,3,13135.99,0.0,7396.86,39407.97,17217.39,Eastern Cape,Online
+ORD00254,2025-11-19,C0031,P004,Monitor,Electronics,1,3055.98,0.0,2057.05,3055.98,998.93,Free State,In-store
+ORD00255,2025-12-04,C0141,P008,Printer Paper,Stationery,1,108.44,0.0,60.13,108.44,48.31,Free State,In-store
+ORD00256,2025-01-09,C0055,P009,Water Bottle,Accessories,3,188.82,0.05,150.23,538.14,87.45,Gauteng,Online
+ORD00257,2025-05-04,C0041,P004,Monitor,Electronics,2,3125.47,0.0,2389.84,6250.94,1471.26,KwaZulu-Natal,In-store
+ORD00258,2025-08-24,C0042,P010,Backpack,Accessories,1,629.2,0.05,486.73,597.74,111.01,Gauteng,Online
+ORD00259,2025-07-27,C0043,P007,Notebook Pack,Stationery,1,86.86,0.0,64.26,86.86,22.6,Eastern Cape,In-store
+ORD00260,2025-11-27,C0022,P006,Desk,Furniture,2,3928.08,0.15,2720.6,6677.74,1236.54,Western Cape,Online
+ORD00261,2025-12-21,C0017,P010,Backpack,Accessories,2,605.73,0.0,484.53,1211.46,242.4,Western Cape,In-store
+ORD00262,2025-01-09,C0040,P004,Monitor,Electronics,2,3308.91,0.1,2175.74,5956.04,1604.56,KwaZulu-Natal,Online
+ORD00263,2025-10-16,C0197,P004,Monitor,Electronics,2,3290.64,0.1,2290.13,5923.15,1342.89,Western Cape,Online
+ORD00264,2025-09-14,C0175,P012,Desk Lamp,Furniture,5,514.77,0.0,399.69,2573.85,575.4,Free State,In-store
+ORD00265,2025-06-17,C0193,P001,Laptop,Electronics,2,12401.1,0.1,7584.48,22321.98,7153.02,Eastern Cape,Online
+ORD00266,2025-12-15,C0038,P010,Backpack,Accessories,2,662.34,0.0,507.0,1324.68,310.68,Gauteng,In-store
+ORD00267,2025-03-20,C0055,P007,Notebook Pack,Stationery,2,88.26,0.05,56.09,167.69,55.51,Gauteng,Online
+ORD00268,2025-06-07,C0230,P008,Printer Paper,Stationery,1,103.53,0.0,62.18,103.53,41.35,Free State,In-store
+ORD00269,2025-02-22,C0198,P001,Laptop,Electronics,1,12693.85,0.05,9670.16,12059.16,2389.0,Gauteng,In-store
+ORD00270,2025-07-31,C0125,P007,Notebook Pack,Stationery,3,85.81,0.1,70.2,231.69,21.09,Free State,Online
+ORD00271,2025-12-17,C0086,P007,Notebook Pack,Stationery,1,81.85,0.0,48.24,81.85,33.61,Eastern Cape,In-store
+ORD00272,2025-08-04,C0254,P005,Office Chair,Furniture,2,2688.76,0.0,1657.83,5377.52,2061.86,Free State,Online
+ORD00273,2025-08-23,C0195,P002,Wireless Mouse,Electronics,1,245.83,0.0,191.07,245.83,54.76,KwaZulu-Natal,In-store
+ORD00274,2025-06-21,C0165,P007,Notebook Pack,Stationery,3,91.45,0.15,53.66,233.2,72.22,Free State,Online
+ORD00275,2025-09-03,C0252,P006,Desk,Furniture,1,4078.46,0.0,3052.39,4078.46,1026.07,Free State,Online
+ORD00276,2025-06-16,C0103,P007,Notebook Pack,Stationery,1,83.16,0.1,66.67,74.84,8.17,Free State,Online
+ORD00277,2025-12-16,C0150,P009,Water Bottle,Accessories,1,192.76,0.1,116.93,173.48,56.55,Gauteng,In-store
+ORD00278,2025-12-11,C0217,P008,Printer Paper,Stationery,1,105.65,0.0,62.5,105.65,43.15,Eastern Cape,Online
+ORD00279,2025-08-18,C0215,P010,Backpack,Accessories,2,650.69,0.0,519.58,1301.38,262.22,Free State,Online
+ORD00280,2025-07-04,C0128,P012,Desk Lamp,Furniture,4,531.5,0.0,304.52,2126.0,907.92,KwaZulu-Natal,Online
+ORD00281,2025-11-28,C0170,P010,Backpack,Accessories,1,668.46,0.2,439.78,534.77,94.99,Eastern Cape,Online
+ORD00282,2025-01-06,C0114,P002,Wireless Mouse,Electronics,1,250.75,0.0,177.22,250.75,73.53,Eastern Cape,In-store
+ORD00283,2025-07-20,C0013,P008,Printer Paper,Stationery,3,110.01,0.05,70.75,313.53,101.28,Eastern Cape,Online
+ORD00284,2025-06-01,C0179,P007,Notebook Pack,Stationery,4,89.51,0.0,66.88,358.04,90.52,KwaZulu-Natal,In-store
+ORD00285,2025-08-22,C0232,P004,Monitor,Electronics,2,2993.98,0.0,2230.33,5987.96,1527.3,KwaZulu-Natal,Online
+ORD00286,2025-06-03,C0085,P001,Laptop,Electronics,3,13198.36,0.0,9568.18,39595.08,10890.54,Western Cape,Online
+ORD00287,2025-10-10,C0095,P003,Keyboard,Electronics,1,447.27,0.0,342.34,447.27,104.93,Western Cape,In-store
+ORD00288,2025-07-22,C0003,P001,Laptop,Electronics,3,12399.15,0.15,8257.58,31617.83,6845.09,Western Cape,Online
+ORD00289,2025-05-23,C0096,P012,Desk Lamp,Furniture,3,486.87,0.0,382.4,1460.61,313.41,KwaZulu-Natal,In-store
+ORD00290,2025-04-11,C0161,P008,Printer Paper,Stationery,1,109.81,0.05,89.03,104.32,15.29,Free State,In-store
+ORD00291,2025-11-09,C0153,P007,Notebook Pack,Stationery,2,89.7,0.0,64.29,179.4,50.82,Free State,Online
+ORD00292,2025-12-11,C0073,P003,Keyboard,Electronics,1,422.42,0.0,274.91,422.42,147.51,Free State,In-store
+ORD00293,2025-08-03,C0089,P010,Backpack,Accessories,1,617.32,0.0,445.45,617.32,171.87,Free State,Online
+ORD00294,2025-09-08,C0184,P005,Office Chair,Furniture,1,2778.05,0.0,1568.14,2778.05,1209.91,Gauteng,In-store
+ORD00295,2025-03-11,C0252,P004,Monitor,Electronics,3,3202.78,0.2,2189.55,7686.67,1118.02,Eastern Cape,In-store
+ORD00296,2025-09-08,C0141,P003,Keyboard,Electronics,1,468.8,0.0,294.81,468.8,173.99,Western Cape,In-store
+ORD00297,2025-03-28,C0059,P008,Printer Paper,Stationery,2,109.92,0.1,75.62,197.86,46.62,KwaZulu-Natal,In-store
+ORD00298,2025-10-05,C0127,P001,Laptop,Electronics,3,11937.08,0.0,7935.67,35811.24,12004.23,KwaZulu-Natal,Online
+ORD00299,2025-08-19,C0122,P005,Office Chair,Furniture,1,2772.7,0.1,2269.09,2495.43,226.34,Western Cape,In-store
+ORD00300,2025-12-30,C0106,P010,Backpack,Accessories,2,612.48,0.0,371.03,1224.96,482.9,Gauteng,In-store
+ORD00301,2025-09-30,C0137,P005,Office Chair,Furniture,2,3014.59,0.0,1896.21,6029.18,2236.76,Free State,Online
+ORD00302,2025-03-11,C0068,P007,Notebook Pack,Stationery,4,89.99,0.2,52.58,287.97,77.65,Western Cape,Online
+ORD00303,2025-12-31,C0138,P006,Desk,Furniture,3,4318.43,0.1,2945.83,11659.76,2822.27,Eastern Cape,In-store
+ORD00304,2025-08-20,C0143,P002,Wireless Mouse,Electronics,2,233.72,0.15,161.08,397.32,75.16,KwaZulu-Natal,In-store
+ORD00305,2025-09-07,C0235,P006,Desk,Furniture,2,4433.3,0.15,2549.8,7536.61,2437.01,KwaZulu-Natal,Online
+ORD00306,2025-10-01,C0146,P007,Notebook Pack,Stationery,1,81.08,0.0,50.47,81.08,30.61,KwaZulu-Natal,Online
+ORD00307,2025-10-17,C0236,P008,Printer Paper,Stationery,3,114.62,0.15,64.46,292.28,98.9,Gauteng,Online
+ORD00308,2025-03-22,C0068,P008,Printer Paper,Stationery,2,108.73,0.2,89.03,173.97,-4.09,KwaZulu-Natal,Online
+ORD00309,2025-05-21,C0085,P002,Wireless Mouse,Electronics,2,244.87,0.0,194.43,489.74,100.88,Gauteng,In-store
+ORD00310,2025-11-17,C0049,P005,Office Chair,Furniture,2,2768.3,0.1,1590.73,4982.94,1801.48,Gauteng,Online
+ORD00311,2025-09-02,C0176,P002,Wireless Mouse,Electronics,1,257.2,0.0,142.1,257.2,115.1,Gauteng,In-store
+ORD00312,2025-12-22,C0053,P003,Keyboard,Electronics,2,420.43,0.0,322.73,840.86,195.4,KwaZulu-Natal,In-store
+ORD00313,2025-06-03,C0074,P003,Keyboard,Electronics,1,476.96,0.1,344.95,429.26,84.31,Gauteng,Online
+ORD00314,2025-11-09,C0211,P011,Headphones,Electronics,1,906.38,0.0,681.63,906.38,224.75,Free State,In-store
+ORD00315,2025-04-22,C0180,P002,Wireless Mouse,Electronics,4,234.93,0.0,175.52,939.72,237.64,Eastern Cape,In-store
+ORD00316,2025-03-13,C0146,P004,Monitor,Electronics,1,3227.34,0.0,2297.87,3227.34,929.47,Gauteng,In-store
+ORD00317,2025-04-16,C0123,P009,Water Bottle,Accessories,2,176.88,0.0,128.14,353.76,97.48,Eastern Cape,In-store
+ORD00318,2025-02-27,C0185,P004,Monitor,Electronics,2,3214.48,0.05,2616.52,6107.51,874.47,KwaZulu-Natal,Online
+ORD00319,2025-07-18,C0038,P010,Backpack,Accessories,1,615.97,0.0,417.12,615.97,198.85,Gauteng,Online
+ORD00320,2025-01-08,C0147,P005,Office Chair,Furniture,1,3001.01,0.15,1973.02,2550.86,577.84,Free State,In-store
+ORD00321,2025-08-05,C0043,P012,Desk Lamp,Furniture,1,523.13,0.05,309.29,496.97,187.68,KwaZulu-Natal,Online
+ORD00322,2025-09-19,C0034,P004,Monitor,Electronics,5,3111.3,0.0,2203.85,15556.5,4537.25,KwaZulu-Natal,In-store
+ORD00323,2025-05-03,C0029,P001,Laptop,Electronics,1,11731.97,0.15,8392.11,9972.17,1580.06,KwaZulu-Natal,Online
+ORD00324,2025-03-03,C0133,P001,Laptop,Electronics,2,11827.67,0.1,9548.65,21289.81,2192.51,Western Cape,In-store
+ORD00325,2025-03-06,C0016,P012,Desk Lamp,Furniture,3,552.15,0.0,418.69,1656.45,400.38,KwaZulu-Natal,In-store
+ORD00326,2025-05-20,C0234,P009,Water Bottle,Accessories,1,182.21,0.1,104.01,163.99,59.98,Free State,In-store
+ORD00327,2025-01-29,C0060,P008,Printer Paper,Stationery,3,103.97,0.0,78.89,311.91,75.24,Western Cape,Online
+ORD00328,2025-01-23,C0019,P001,Laptop,Electronics,1,12265.96,0.0,7243.33,12265.96,5022.63,Free State,In-store
+ORD00329,2025-04-25,C0191,P006,Desk,Furniture,1,4079.0,0.15,3153.15,3467.15,314.0,Gauteng,Online
+ORD00330,2025-04-02,C0239,P004,Monitor,Electronics,3,3432.49,0.2,1951.75,8237.98,2382.73,KwaZulu-Natal,In-store
+ORD00331,2025-06-17,C0156,P002,Wireless Mouse,Electronics,2,238.03,0.0,167.15,476.06,141.76,Free State,Online
+ORD00332,2025-08-26,C0126,P006,Desk,Furniture,2,4383.2,0.0,2642.04,8766.4,3482.32,Western Cape,Online
+ORD00333,2025-07-29,C0172,P001,Laptop,Electronics,1,13179.15,0.0,10369.93,13179.15,2809.22,Gauteng,In-store
+ORD00334,2025-06-07,C0073,P002,Wireless Mouse,Electronics,1,246.79,0.2,199.78,197.43,-2.35,KwaZulu-Natal,Online
+ORD00335,2025-01-23,C0044,P004,Monitor,Electronics,4,3302.83,0.0,2148.73,13211.32,4616.4,Free State,Online
+ORD00336,2025-09-16,C0067,P003,Keyboard,Electronics,2,456.62,0.0,258.82,913.24,395.6,Western Cape,In-store
+ORD00337,2025-05-14,C0232,P006,Desk,Furniture,4,4423.04,0.0,2822.29,17692.16,6403.0,KwaZulu-Natal,Online
+ORD00338,2025-02-08,C0231,P004,Monitor,Electronics,1,2999.79,0.1,1735.46,2699.81,964.35,Eastern Cape,In-store
+ORD00339,2025-07-28,C0136,P002,Wireless Mouse,Electronics,2,238.31,0.2,150.91,381.3,79.48,Gauteng,Online
+ORD00340,2025-03-22,C0168,P011,Headphones,Electronics,1,965.7,0.1,587.2,869.13,281.93,Western Cape,Online
+ORD00341,2025-12-31,C0090,P004,Monitor,Electronics,5,2969.06,0.0,1872.55,14845.3,5482.55,Gauteng,In-store
+ORD00342,2025-08-20,C0072,P009,Water Bottle,Accessories,3,178.91,0.0,137.23,536.73,125.04,Gauteng,Online
+ORD00343,2025-02-01,C0044,P004,Monitor,Electronics,1,3134.59,0.1,2257.47,2821.13,563.66,Free State,In-store
+ORD00344,2025-02-08,C0048,P001,Laptop,Electronics,5,12791.97,0.0,9830.77,63959.85,14806.0,KwaZulu-Natal,Online
+ORD00345,2025-01-22,C0255,P008,Printer Paper,Stationery,1,108.82,0.15,81.14,92.5,11.36,Gauteng,In-store
+ORD00346,2025/13/40,C0077,P007,Notebook Pack,Stationery,1,80.75,0.0,50.51,80.75,30.24,Gauteng,Online
+ORD00347,2025-11-28,C0197,P005,Office Chair,Furniture,2,2790.61,0.15,1600.93,4744.04,1542.18,Western Cape,In-store
+ORD00348,2025-04-13,C0010,P011,Headphones,Electronics,4,969.87,0.0,743.49,3879.48,905.52,Eastern Cape,In-store
+ORD00349,2025-09-03,C0139,P009,Water Bottle,Accessories,3,181.89,0.0,115.83,545.67,198.18,Western Cape,Online
+ORD00350,2025-06-13,C0242,P010,Backpack,Accessories,1,678.97,0.15,384.17,577.12,192.95,Free State,In-store
+ORD00351,2025-10-27,C0029,P004,Monitor,Electronics,5,3280.31,0.0,2040.23,16401.55,6200.4,Western Cape,In-store
+ORD00352,2025-07-01,C0015,P003,Keyboard,Electronics,1,472.05,0.05,348.54,448.45,99.91,KwaZulu-Natal,Online
+ORD00353,2025-10-16,C0090,P004,Monitor,Electronics,3,3440.84,0.1,2396.11,9290.27,2101.94,Eastern Cape,Online
+ORD00354,2025-02-16,C0104,P001,Laptop,Electronics,1,12552.9,0.0,6906.41,12552.9,5646.49,Western Cape,In-store
+ORD00355,2025-04-01,C0057,P006,Desk,Furniture,1,4337.56,0.0,2551.55,4337.56,1786.01,Free State,In-store
+ORD00356,2025-02-07,C0166,P006,Desk,Furniture,2,4257.8,0.05,2728.7,8089.82,2632.42,Western Cape,Online
+ORD00357,2025-08-12,C0183,P011,Headphones,Electronics,5,900.48,0.05,730.79,4277.28,623.33,Western Cape,Online
+ORD00358,2025-07-13,C0201,P005,Office Chair,Furniture,3,2655.61,0.0,1461.87,7966.83,3581.22,Free State,Online
+ORD00359,2025-04-04,C0054,P010,Backpack,Accessories,1,661.58,0.1,478.13,595.42,117.29,Eastern Cape,Online
+ORD00360,2025-06-19,C0046,P012,Desk Lamp,Furniture,1,504.98,0.0,364.48,504.98,140.5,KwaZulu-Natal,In-store
+ORD00361,2025-01-06,C0001,P005,Office Chair,Furniture,1,2733.02,0.05,2083.92,2596.37,512.45,Gauteng,In-store
+ORD00362,2025-08-13,C0180,P012,Desk Lamp,Furniture,1,512.85,0.0,404.17,512.85,108.68,Free State,In-store
+ORD00363,2025-02-21,C0232,P008,Printer Paper,Stationery,3,114.55,0.05,69.98,326.47,116.53,Gauteng,Online
+ORD00364,2025-05-31,C0193,P001,Laptop,Electronics,1,11648.4,0.2,6941.61,9318.72,2377.11,Western Cape,Online
+ORD00365,2025-10-08,C0221,P002,Wireless Mouse,Electronics,1,265.73,0.2,196.7,212.58,15.88,Western Cape,In-store
+ORD00366,2025-03-22,C0136,P001,Laptop,Electronics,1,11879.97,0.0,8770.31,11879.97,3109.66,KwaZulu-Natal,In-store
+ORD00367,2025-05-02,C0185,P002,Wireless Mouse,Electronics,1,263.59,0.05,155.91,250.41,94.5,Gauteng,In-store
+ORD00368,2025-02-14,C0106,P005,Office Chair,Furniture,3,2791.19,0.05,1608.25,7954.89,3130.14,Western Cape,In-store
+ORD00369,2025-02-11,C0136,P008,Printer Paper,Stationery,3,108.2,0.0,73.8,324.6,103.2,Gauteng,In-store
+ORD00370,2025-04-05,C0239,P006,Desk,Furniture,4,4163.56,0.0,2585.95,16654.24,6310.44,KwaZulu-Natal,Online
+ORD00371,2025-05-18,C0177,P010,Backpack,Accessories,1,667.42,0.1,382.53,600.68,218.15,Free State,In-store
+ORD00372,2025-10-29,C0244,P004,Monitor,Electronics,2,3363.02,0.1,2229.79,6053.44,1593.86,Free State,Online
+ORD00373,2025-09-01,C0076,P005,Office Chair,Furniture,1,2896.01,0.15,1985.41,2461.61,476.2,Gauteng,In-store
+ORD00374,2025-03-30,C0223,P003,Keyboard,Electronics,5,423.09,0.1,281.06,1903.9,498.6,Western Cape,Online
+ORD00375,2025-11-01,C0204,P005,Office Chair,Furniture,1,2937.69,0.1,1684.76,2643.92,959.16,Free State,In-store
+ORD00376,2025-05-22,C0215,P009,Water Bottle,Accessories,2,188.25,0.15,135.21,320.02,49.6,Gauteng,In-store
+ORD00377,2025-03-18,C0055,P003,Keyboard,Electronics,2,483.47,0.05,278.99,918.59,360.61,Free State,Online
+ORD00378,2025-05-27,C0243,P009,Water Bottle,Accessories,4,173.21,0.15,125.89,588.91,85.35,Gauteng,Online
+ORD00379,2025-05-22,C0170,P007,Notebook Pack,Stationery,1,87.63,0.05,49.11,83.25,34.14,Western Cape,Online
+ORD00380,2025-09-01,C0144,P005,Office Chair,Furniture,4,2942.19,0.0,1858.95,11768.76,4332.96,Eastern Cape,Online
+ORD00381,2025-04-27,C0214,P003,Keyboard,Electronics,1,469.73,0.1,299.05,422.76,123.71,Free State,Online
+ORD00382,2025-04-07,C0192,P008,Printer Paper,Stationery,1,114.24,0.1,86.26,102.82,16.56,Gauteng,Online
+ORD00383,2025-02-03,C0015,P005,Office Chair,Furniture,2,2925.67,0.0,2023.27,5851.34,1804.8,Western Cape,Online
+ORD00384,2025-04-13,C0141,P001,Laptop,Electronics,1,13336.06,0.0,9872.03,13336.06,3464.03,KwaZulu-Natal,In-store
+ORD00385,2025-09-16,C0229,P007,Notebook Pack,Stationery,2,78.62,0.0,51.15,157.24,54.94,Western Cape,In-store
+ORD00386,2025-10-28,C0047,P009,Water Bottle,Accessories,1,191.36,0.0,143.94,191.36,47.42,KwaZulu-Natal,Online
+ORD00387,2025-07-17,C0116,P001,Laptop,Electronics,1,13429.84,0.05,10494.35,12758.35,2264.0,Western Cape,In-store
+ORD00388,2025-11-30,C0243,P007,Notebook Pack,Stationery,2,91.35,0.15,67.07,155.29,21.15,Western Cape,Online
+ORD00389,2025-11-04,C0141,P001,Laptop,Electronics,1,13386.01,0.05,9938.31,12716.71,2778.4,Eastern Cape,In-store
+ORD00390,2025-06-28,C0204,P008,Printer Paper,Stationery,1,113.12,0.0,87.39,113.12,25.73,Free State,Online
+ORD00391,2025-01-04,C0145,P009,Water Bottle,Accessories,5,189.77,0.2,133.14,759.08,93.38,KwaZulu-Natal,Online
+ORD00392,2025-09-04,C0153,P002,Wireless Mouse,Electronics,1,243.01,0.0,151.82,243.01,91.19,Western Cape,Online
+ORD00393,2025-09-22,C0164,P004,Monitor,Electronics,4,3354.81,0.1,2388.65,12077.32,2522.72,Western Cape,Online
+ORD00394,2025-12-02,C0019,P008,Printer Paper,Stationery,5,108.57,0.0,71.1,542.85,187.35,Free State,Online
+ORD00395,2025-06-25,C0184,P012,Desk Lamp,Furniture,2,531.51,0.05,360.6,1009.87,288.67,Free State,In-store
+ORD00396,2025-03-29,C0133,P011,Headphones,Electronics,3,888.84,0.0,519.57,2666.52,1107.81,Free State,Online
+ORD00397,2025-12-15,C0216,P006,Desk,Furniture,2,4014.08,0.0,3152.2,8028.16,1723.76,KwaZulu-Natal,In-store
+ORD00398,2025-05-14,C0037,P010,Backpack,Accessories,1,646.94,0.15,507.15,549.9,42.75,Eastern Cape,Online
+ORD00399,2025-09-14,C0078,P002,Wireless Mouse,Electronics,3,241.93,0.0,136.59,725.79,316.02,Western Cape,Online
+ORD00400,2025-06-25,C0093,P007,Notebook Pack,Stationery,5,91.62,0.15,53.93,389.38,119.73,Gauteng,In-store
+ORD00401,2025-06-20,C0108,P011,Headphones,Electronics,5,882.82,0.0,593.3,4414.1,1447.6,Western Cape,Online
+ORD00402,2025-09-08,C0245,P002,Wireless Mouse,Electronics,1,247.18,0.0,164.58,247.18,82.6,Eastern Cape,Online
+ORD00403,2025-01-20,C0098,P009,Water Bottle,Accessories,1,166.01,0.0,105.75,166.01,60.26,Gauteng,Online
+ORD00404,2025-11-17,C0197,P012,Desk Lamp,Furniture,1,507.05,0.05,296.53,481.7,185.17,Free State,In-store
+ORD00405,2025-03-27,C0173,P002,Wireless Mouse,Electronics,3,241.63,0.0,180.38,724.89,183.75,Eastern Cape,Online
+ORD00406,2025-06-25,C0207,P008,Printer Paper,Stationery,1,117.89,0.0,94.07,117.89,23.82,Gauteng,Online
+ORD00407,2025-04-25,C0064,P012,Desk Lamp,Furniture,5,480.22,0.0,329.55,2401.1,753.35,KwaZulu-Natal,Online
+ORD00408,2025-07-12,C0056,P011,Headphones,Electronics,1,881.39,0.0,721.47,881.39,159.92,Gauteng,Online
+ORD00409,2025-12-20,C0079,P002,Wireless Mouse,Electronics,1,251.89,0.0,170.8,251.89,81.09,Western Cape,Online
+ORD00410,2025-06-04,C0071,P007,Notebook Pack,Stationery,2,81.87,0.05,58.42,155.55,38.71,Eastern Cape,Online
+ORD00411,2025-09-19,C0103,P012,Desk Lamp,Furniture,2,543.69,0.0,372.1,1087.38,343.18,KwaZulu-Natal,Online
+ORD00412,2025-07-03,C0247,P012,Desk Lamp,Furniture,1,524.01,0.0,417.01,524.01,107.0,KwaZulu-Natal,Online
+ORD00413,2025-01-02,C0077,P001,Laptop,Electronics,2,13170.46,0.15,9622.81,22389.78,3144.16,Gauteng,Online
+ORD00414,2025-02-21,C0026,P005,Office Chair,Furniture,2,3013.83,0.0,1872.53,6027.66,2282.6,Gauteng,Online
+ORD00415,2025-01-21,C0024,P005,Office Chair,Furniture,1,2766.85,0.05,1608.35,2628.51,1020.16,Gauteng,Online
+ORD00416,2025-12-06,C0048,P011,Headphones,Electronics,1,940.53,0.0,675.2,940.53,265.33,KwaZulu-Natal,In-store
+ORD00417,2025-04-04,C0245,P002,Wireless Mouse,Electronics,1,240.87,0.2,157.56,192.7,35.14,Eastern Cape,Online
+ORD00418,2025-02-27,C0214,P003,Keyboard,Electronics,2,481.86,0.0,285.76,963.72,392.2,Free State,In-store
+ORD00419,2025-10-19,C0067,P011,Headphones,Electronics,1,992.43,0.05,709.65,942.81,233.16,Eastern Cape,In-store
+ORD00420,2025-02-27,C0115,P007,Notebook Pack,Stationery,1,87.11,0.0,48.2,87.11,38.91,KwaZulu-Natal,Online
+ORD00421,2025-08-10,C0077,P011,Headphones,Electronics,2,974.88,0.0,705.01,1949.76,539.74,Free State,Online
+ORD00422,2025-01-06,C0085,P011,Headphones,Electronics,4,945.33,0.0,646.49,3781.32,1195.36,Gauteng,In-store
+ORD00423,2025-06-14,C0194,P004,Monitor,Electronics,1,3203.55,0.0,2238.11,3203.55,965.44,Eastern Cape,Online
+ORD00424,2025-02-10,C0162,P008,Printer Paper,Stationery,1,102.75,0.05,70.34,97.61,27.27,Gauteng,In-store
+ORD00425,2025-12-01,C0047,P001,Laptop,Electronics,1,12614.26,0.0,6938.42,12614.26,5675.84,Free State,In-store
+ORD00426,2025-09-18,C0028,P009,Water Bottle,Accessories,1,192.97,0.05,125.06,183.32,58.26,Western Cape,In-store
+ORD00427,2025-06-19,C0232,P009,Water Bottle,Accessories,3,186.24,0.05,120.7,530.78,168.68,Gauteng,Online
+ORD00428,2025-12-04,C0192,P004,Monitor,Electronics,1,3268.43,0.0,2503.54,3268.43,764.89,Gauteng,Online
+ORD00429,2025-03-26,C0101,P008,Printer Paper,Stationery,1,113.9,0.1,65.93,102.51,36.58,Western Cape,Online
+ORD00430,2025-07-21,C0213,P004,Monitor,Electronics,2,3311.0,0.1,1917.39,5959.8,2125.02,Gauteng,Online
+ORD00431,2025-08-19,C0025,P008,Printer Paper,Stationery,2,103.57,0.2,70.91,165.71,23.89,Free State,In-store
+ORD00432,2025-10-27,C0089,P008,Printer Paper,Stationery,4,117.22,0.1,86.37,421.99,76.51,Western Cape,Online
+ORD00433,2025-07-18,C0128,P011,Headphones,Electronics,2,950.62,0.15,621.57,1616.05,372.91,KwaZulu-Natal,In-store
+ORD00434,2025-06-25,C0154,P005,Office Chair,Furniture,2,2760.91,0.0,2040.32,5521.82,1441.18,Free State,In-store
+ORD00435,2025-12-31,C0149,P012,Desk Lamp,Furniture,4,495.11,0.05,355.75,1881.42,458.42,KwaZulu-Natal,Online
+ORD00436,2025-12-30,C0060,P011,Headphones,Electronics,5,956.46,0.0,690.52,4782.3,1329.7,KwaZulu-Natal,In-store
+ORD00437,2025-10-26,C0147,P010,Backpack,Accessories,4,668.12,0.1,528.71,2405.23,290.39,Eastern Cape,Online
+ORD00438,2025-09-25,C0083,P002,Wireless Mouse,Electronics,1,256.81,0.0,155.11,256.81,101.7,KwaZulu-Natal,In-store
+ORD00439,2025-03-16,C0232,P001,Laptop,Electronics,2,13007.19,0.0,7267.41,26014.38,11479.56,Gauteng,Online
+ORD00440,2025-11-28,C0025,P009,Water Bottle,Accessories,1,188.55,0.0,139.14,188.55,49.41,Eastern Cape,In-store
+ORD00441,2025-08-02,C0227,P011,Headphones,Electronics,1,875.97,0.05,541.23,832.17,290.94,Western Cape,In-store
+ORD00442,2025-10-29,C0230,P009,Water Bottle,Accessories,3,186.48,0.0,112.31,559.44,222.51,Western Cape,Online
+ORD00443,2025-04-06,C0136,P003,Keyboard,Electronics,3,416.93,0.0,260.73,1250.79,468.6,Western Cape,Online
+ORD00444,2025-10-27,C0166,P005,Office Chair,Furniture,1,2996.0,0.0,1680.11,2996.0,1315.89,Free State,Online
+ORD00445,2025-11-17,C0038,P010,Backpack,Accessories,3,680.15,0.0,475.11,2040.45,615.12,KwaZulu-Natal,Online
+ORD00446,2025-04-05,C0048,P009,Water Bottle,Accessories,1,177.58,0.0,123.42,177.58,54.16,KwaZulu-Natal,Online
+ORD00447,2025-04-20,C0244,P011,Headphones,Electronics,1,907.2,0.0,683.32,907.2,223.88,Free State,Online
+ORD00448,2025-02-28,C0125,P011,Headphones,Electronics,1,971.62,0.0,775.38,971.62,196.24,Gauteng,In-store
+ORD00449,2025-07-15,C0192,P002,Wireless Mouse,Electronics,1,241.31,0.0,192.1,241.31,49.21,Free State,In-store
+ORD00450,2025-09-07,C0050,P001,Laptop,Electronics,1,12140.63,0.05,6947.27,11533.6,4586.33,Western Cape,Online
+ORD00451,2025-11-17,C0054,P002,Wireless Mouse,Electronics,1,238.53,0.05,175.33,226.6,51.27,Western Cape,In-store
+ORD00452,2025-11-28,C0045,P002,Wireless Mouse,Electronics,3,248.37,0.0,158.85,745.11,268.56,Gauteng,Online
+ORD00453,2025-04-02,C0199,P005,Office Chair,Furniture,2,2677.99,0.05,1659.91,5088.18,1768.36,Eastern Cape,In-store
+ORD00454,2025-08-10,C0033,P006,Desk,Furniture,1,4223.41,0.05,3054.3,4012.24,957.94,Free State,Online
+ORD00455,2025-12-25,C0045,P002,Wireless Mouse,Electronics,1,241.59,0.0,177.61,241.59,63.98,KwaZulu-Natal,In-store
+ORD00456,2025-07-15,C0201,P007,Notebook Pack,Stationery,3,80.33,0.0,48.95,240.99,94.14,Free State,In-store
+ORD00457,2025-11-21,C0192,P003,Keyboard,Electronics,1,483.51,0.15,379.13,410.98,31.85,Gauteng,Online
+ORD00458,2025-03-05,C0157,P001,Laptop,Electronics,1,12574.3,0.05,10130.92,11945.58,1814.66,Western Cape,In-store
+ORD00459,2025-04-19,C0130,P007,Notebook Pack,Stationery,4,80.14,0.15,48.06,272.48,80.24,Western Cape,Online
+ORD00460,2025-04-03,C0237,P011,Headphones,Electronics,3,1003.41,0.15,804.47,2558.7,145.29,Free State,Online
+ORD00461,2025-05-29,C0170,P011,Headphones,Electronics,1,984.29,0.0,670.83,984.29,313.46,KwaZulu-Natal,Online
+ORD00462,2025-12-10,C0249,P011,Headphones,Electronics,1,884.61,0.0,532.75,884.61,351.86,Eastern Cape,In-store
+ORD00463,2025-11-12,C0162,P011,Headphones,Electronics,1,959.96,0.05,622.45,911.96,289.51,Eastern Cape,Online
+ORD00464,2025-01-03,C0185,P006,Desk,Furniture,1,4361.16,0.0,2912.18,4361.16,1448.98,Western Cape,In-store
+ORD00465,2025-09-03,C0042,P008,Printer Paper,Stationery,1,109.77,0.1,63.6,98.79,35.19,KwaZulu-Natal,Online
+ORD00466,2025-10-03,C0010,P004,Monitor,Electronics,1,2983.15,0.15,1701.46,2535.68,834.22,Free State,Online
+ORD00467,2025-10-25,C0242,P010,Backpack,Accessories,1,692.26,0.05,483.84,657.65,173.81,Western Cape,In-store
+ORD00468,2025-07-20,C0257,P004,Monitor,Electronics,4,3382.87,0.05,1982.86,12854.91,4923.47,Free State,Online
+ORD00469,2025-07-23,C0085,P006,Desk,Furniture,2,4433.84,0.05,3404.15,8424.3,1616.0,Free State,Online
+ORD00470,2025-08-17,C0248,P003,Keyboard,Electronics,1,461.48,0.15,374.39,392.26,17.87,KwaZulu-Natal,Online
+ORD00471,2025-04-23,C0185,P008,Printer Paper,Stationery,1,105.32,0.0,76.94,105.32,28.38,Eastern Cape,In-store
+ORD00472,2025-08-21,C0141,P001,Laptop,Electronics,1,11706.45,0.05,9499.54,11121.13,1621.59,KwaZulu-Natal,Online
+ORD00473,2025-07-12,C0129,P011,Headphones,Electronics,1,1010.53,0.05,577.03,960.0,382.97,Eastern Cape,Online
+ORD00474,2025-09-22,C0004,P007,Notebook Pack,Stationery,1,84.82,0.15,57.69,72.1,14.41,Free State,Online
+ORD00475,2025-08-14,C0081,P003,Keyboard,Electronics,1,434.22,0.0,256.44,434.22,177.78,KwaZulu-Natal,Online
+ORD00476,2025-12-05,C0246,P004,Monitor,Electronics,1,3002.03,0.0,2198.42,3002.03,803.61,Western Cape,Online
+ORD00477,2025-11-28,C0021,P007,Notebook Pack,Stationery,1,86.0,0.0,51.04,86.0,34.96,Free State,Online
+ORD00478,2025-01-29,C0010,P003,Keyboard,Electronics,1,482.99,0.0,343.81,482.99,139.18,KwaZulu-Natal,Online
+ORD00479,2025-04-21,C0211,P008,Printer Paper,Stationery,2,109.68,0.0,66.82,219.36,85.72,Free State,Online
+ORD00480,2025-10-26,C0233,P003,Keyboard,Electronics,2,426.08,0.0,313.22,852.16,225.72,Free State,Online
+ORD00481,2025-04-28,C0259,P007,Notebook Pack,Stationery,1,80.95,0.0,63.31,80.95,17.64,Eastern Cape,Online
+ORD00482,2025-11-07,C0258,P002,Wireless Mouse,Electronics,1,253.99,0.15,199.89,215.89,16.0,Gauteng,Online
+ORD00483,2025-09-04,C0221,P011,Headphones,Electronics,1,999.78,0.05,792.01,949.79,157.78,Free State,In-store
+ORD00484,2025-07-09,C0196,P001,Laptop,Electronics,2,13376.84,0.0,9098.57,26753.68,8556.54,KwaZulu-Natal,Online
+ORD00485,2025-08-06,C0210,P003,Keyboard,Electronics,1,479.53,0.1,274.59,431.58,156.99,KwaZulu-Natal,Online
+ORD00486,2025-01-03,C0193,P012,Desk Lamp,Furniture,3,521.88,0.0,360.27,1565.64,484.83,Western Cape,In-store
+ORD00487,2025-07-29,C0217,P006,Desk,Furniture,1,4257.37,0.0,2641.92,4257.37,1615.45,Free State,In-store
+ORD00488,2025-11-10,C0248,P005,Office Chair,Furniture,5,2667.25,0.0,1864.59,13336.25,4013.3,Western Cape,In-store
+ORD00489,2025-10-14,C0204,P009,Water Bottle,Accessories,2,182.24,0.2,138.33,291.58,14.92,Western Cape,Online
+ORD00490,2025-04-28,C0174,P008,Printer Paper,Stationery,3,102.96,0.15,70.76,262.55,50.27,Free State,Online
+ORD00491,2025-03-24,C0223,P007,Notebook Pack,Stationery,5,79.44,0.0,46.81,397.2,163.15,Gauteng,Online
+ORD00492,2025-05-15,C0206,P004,Monitor,Electronics,1,3314.94,0.05,2656.21,3149.19,492.98,Free State,In-store
+ORD00493,2025-12-31,C0006,P010,Backpack,Accessories,1,616.23,0.1,421.18,554.61,133.43,Western Cape,In-store
+ORD00494,2025-04-10,C0019,P001,Laptop,Electronics,3,12896.9,0.0,9235.49,38690.7,10984.23,KwaZulu-Natal,Online
+ORD00495,2025-12-02,C0203,P001,Laptop,Electronics,5,12051.87,0.0,7928.29,60259.35,20617.9,Eastern Cape,Online
+ORD00496,2025-09-23,C0179,P001,Laptop,Electronics,3,11680.33,0.0,7321.39,35040.99,13076.82,KwaZulu-Natal,In-store
+ORD00497,2025-04-26,C0090,P010,Backpack,Accessories,5,640.01,0.0,352.81,3200.05,1436.0,Eastern Cape,Online
+ORD00498,2025-10-14,C0132,P002,Wireless Mouse,Electronics,2,234.68,0.0,161.6,469.36,146.16,Free State,In-store
+ORD00499,2025-12-22,C0235,P008,Printer Paper,Stationery,5,114.75,0.05,86.58,545.06,112.16,Eastern Cape,Online
+ORD00500,2025-09-04,C0118,P002,Wireless Mouse,Electronics,1,261.55,0.0,159.42,261.55,102.13,KwaZulu-Natal,In-store
+ORD00501,2025-06-30,C0205,P009,Water Bottle,Accessories,2,173.18,0.1,108.68,311.72,94.36,KwaZulu-Natal,Online
+ORD00502,2025-10-11,C0098,P003,Keyboard,Electronics,2,478.39,0.0,297.87,956.78,361.04,Eastern Cape,Online
+ORD00503,2025-05-01,C0183,P012,Desk Lamp,Furniture,1,497.47,0.0,385.76,497.47,111.71,Western Cape,Online
+ORD00504,2025-03-03,C0022,P002,Wireless Mouse,Electronics,2,254.55,0.05,192.53,483.64,98.58,Eastern Cape,In-store
+ORD00505,2025-11-14,C0252,P006,Desk,Furniture,2,4466.78,0.2,3504.49,7146.85,137.87,Western Cape,In-store
+ORD00506,2025-07-23,C0017,P004,Monitor,Electronics,3,3213.18,0.0,2134.38,9639.54,3236.4,Free State,In-store
+ORD00507,2025-07-21,C0162,P011,Headphones,Electronics,3,892.3,0.0,615.61,2676.9,830.07,Gauteng,Online
+ORD00508,2025-12-12,C0096,P004,Monitor,Electronics,1,3129.14,0.0,2449.17,3129.14,679.97,Free State,In-store
+ORD00509,2025-05-02,C0108,P005,Office Chair,Furniture,2,2739.93,0.05,1875.94,5205.87,1453.99,Eastern Cape,In-store
+ORD00510,2025-07-06,C0118,P007,Notebook Pack,Stationery,1,79.98,0.0,56.43,79.98,23.55,Gauteng,In-store
+ORD00511,2025-05-01,C0077,P009,Water Bottle,Accessories,1,169.8,0.0,137.36,169.8,32.44,Eastern Cape,Online
+ORD00512,2025-04-01,C0162,P007,Notebook Pack,Stationery,2,89.75,0.2,61.89,143.6,19.82,Eastern Cape,In-store
+ORD00513,2025-05-09,C0111,P009,Water Bottle,Accessories,3,168.45,0.0,100.08,505.35,205.11,KwaZulu-Natal,In-store
+ORD00514,2025-11-19,C0132,P002,Wireless Mouse,Electronics,1,244.44,0.0,171.42,244.44,73.02,KwaZulu-Natal,Online
+ORD00515,2025-07-30,C0090,P002,Wireless Mouse,Electronics,1,254.22,0.05,179.42,241.51,62.09,KwaZulu-Natal,In-store
+ORD00516,2025-06-16,C0147,P011,Headphones,Electronics,2,941.93,0.1,538.0,1695.47,619.47,Eastern Cape,Online
+ORD00517,2025-03-27,C0037,P011,Headphones,Electronics,3,969.95,0.0,683.18,2909.85,860.31,Gauteng,Online
+ORD00518,2025-06-25,C0203,P004,Monitor,Electronics,1,3307.74,0.05,2359.92,3142.35,782.43,KwaZulu-Natal,In-store
+ORD00519,2025-07-05,C0012,P012,Desk Lamp,Furniture,2,512.84,0.2,307.52,820.54,205.5,Western Cape,Online
+ORD00520,2025-12-05,C0053,P005,Office Chair,Furniture,4,2611.87,0.1,1554.23,9402.73,3185.81,Gauteng,Online
+ORD00521,2025-08-31,C0054,P009,Water Bottle,Accessories,1,180.69,0.1,147.97,162.62,14.65,KwaZulu-Natal,Online
+ORD00522,2025-02-13,C0227,P011,Headphones,Electronics,4,908.86,0.0,680.87,3635.44,911.96,Western Cape,Online
+ORD00523,2025-09-27,C0244,P003,Keyboard,Electronics,1,475.95,0.05,303.56,452.15,148.59,Eastern Cape,In-store
+ORD00524,2025-10-08,C0234,P008,Printer Paper,Stationery,1,110.69,0.15,78.54,94.09,15.55,Free State,In-store
+ORD00525,2025-09-26,C0046,P011,Headphones,Electronics,2,926.77,0.0,644.76,1853.54,564.02,Eastern Cape,In-store
+ORD00526,2025-07-07,C0070,P007,Notebook Pack,Stationery,1,78.2,0.0,60.23,78.2,17.97,KwaZulu-Natal,In-store
+ORD00527,2025-08-29,C0005,P009,Water Bottle,Accessories,1,192.87,0.15,130.92,163.94,33.02,Eastern Cape,In-store
+ORD00528,2025-11-02,C0224,P004,Monitor,Electronics,3,3040.55,0.0,2396.51,9121.65,1932.12,Eastern Cape,Online
+ORD00529,2025-03-25,C0217,P012,Desk Lamp,Furniture,3,509.88,0.0,316.64,1529.64,579.72,Western Cape,In-store
+ORD00530,2025-05-26,C0094,P011,Headphones,Electronics,3,936.76,0.1,731.09,2529.25,335.98,Western Cape,In-store
+ORD00531,2025-02-26,C0165,P011,Headphones,Electronics,2,980.47,0.0,669.5,1960.94,621.94,Gauteng,Online
+ORD00532,2025-01-26,C0225,P009,Water Bottle,Accessories,1,173.72,0.2,101.41,138.98,37.57,Gauteng,Online
+ORD00533,2025-02-16,C0256,P003,Keyboard,Electronics,1,444.26,0.0,338.59,444.26,105.67,KwaZulu-Natal,In-store
+ORD00534,2025-12-23,C0201,P001,Laptop,Electronics,1,13403.29,0.1,7574.61,12062.96,4488.35,Gauteng,In-store
+ORD00535,2025-04-03,C0128,P004,Monitor,Electronics,4,3139.37,0.0,1737.35,12557.48,5608.08,Eastern Cape,In-store
+ORD00536,2025-05-07,C0107,P012,Desk Lamp,Furniture,5,539.58,0.0,310.46,2697.9,1145.6,Eastern Cape,In-store
+ORD00537,2025-12-15,C0063,P005,Office Chair,Furniture,4,2902.25,0.0,2179.81,11609.0,2889.76,KwaZulu-Natal,In-store
+ORD00538,2025-11-23,C0058,P005,Office Chair,Furniture,1,2962.92,0.15,1803.83,2518.48,714.65,Western Cape,In-store
+ORD00539,2025-06-16,C0005,P001,Laptop,Electronics,1,11739.3,0.0,8957.89,11739.3,2781.41,Gauteng,In-store
+ORD00540,2025-12-19,C0174,P010,Backpack,Accessories,1,623.87,0.1,427.34,561.48,134.14,Gauteng,Online
+ORD00541,2025-07-02,C0163,P011,Headphones,Electronics,1,890.32,0.0,606.95,890.32,283.37,Free State,In-store
+ORD00542,2025-08-13,C0021,P012,Desk Lamp,Furniture,1,508.2,0.05,298.0,482.79,184.79,Eastern Cape,In-store
+ORD00543,2025-10-14,C0166,P005,Office Chair,Furniture,2,2829.88,0.0,1971.8,5659.76,1716.16,Eastern Cape,In-store
+ORD00544,2025-11-03,C0188,P009,Water Bottle,Accessories,1,178.54,0.0,137.7,178.54,40.84,Eastern Cape,Online
+ORD00545,2025-11-23,C0123,P009,Water Bottle,Accessories,1,166.14,0.0,129.81,166.14,36.33,KwaZulu-Natal,Online
+ORD00546,2025-12-04,C0079,P009,Water Bottle,Accessories,3,185.28,0.0,140.21,555.84,135.21,Free State,In-store
+ORD00547,2025-06-15,C0067,P007,Notebook Pack,Stationery,2,85.32,0.0,48.46,170.64,73.72,Western Cape,Online
+ORD00548,2025-04-14,C0251,P002,Wireless Mouse,Electronics,2,252.84,0.0,196.15,505.68,113.38,Free State,In-store
+ORD00549,2025-01-26,C0252,P006,Desk,Furniture,1,3872.79,0.1,3093.12,3485.51,392.39,Gauteng,In-store
+ORD00550,2025-11-24,C0030,P001,Laptop,Electronics,1,13280.86,0.1,10252.12,11952.77,1700.65,Free State,In-store
+ORD00551,2025-09-28,C0050,P001,Laptop,Electronics,3,11655.87,0.1,7090.18,31470.85,10200.31,Gauteng,Online
+ORD00552,2025-09-30,C0092,P007,Notebook Pack,Stationery,1,81.58,0.0,58.64,81.58,22.94,Free State,In-store
+ORD00553,2025-02-24,C0054,P011,Headphones,Electronics,2,980.79,0.05,652.53,1863.5,558.44,Western Cape,Online
+ORD00554,2025-10-09,C0181,P007,Notebook Pack,Stationery,2,85.46,0.05,60.85,162.37,40.67,KwaZulu-Natal,In-store
+ORD00555,2025-07-10,C0110,P007,Notebook Pack,Stationery,3,88.07,0.0,62.91,264.21,75.48,Eastern Cape,In-store
+ORD00556,2025-07-04,C0009,P008,Printer Paper,Stationery,1,113.98,0.0,92.94,113.98,21.04,Free State,Online
+ORD00557,2025-06-04,C0142,P001,Laptop,Electronics,1,13211.44,0.0,7343.7,13211.44,5867.74,Free State,Online
+ORD00558,2025-02-18,C0128,P001,Laptop,Electronics,2,12029.98,0.0,9506.08,24059.96,5047.8,Western Cape,In-store
+ORD00559,2025-06-03,C0167,P002,Wireless Mouse,Electronics,2,238.7,0.05,136.26,453.53,181.01,Eastern Cape,Online
+ORD00560,2025-09-07,C0020,P012,Desk Lamp,Furniture,2,486.33,0.1,351.82,875.39,171.75,Free State,In-store
+ORD00561,2025-02-10,C0062,P001,Laptop,Electronics,4,13259.59,0.0,8847.62,53038.36,17647.88,Western Cape,Online
+ORD00562,2025-11-21,C0077,P011,Headphones,Electronics,1,880.26,0.0,612.47,880.26,267.79,KwaZulu-Natal,Online
+ORD00563,2025-03-20,C0259,P001,Laptop,Electronics,2,13442.08,0.2,10125.47,21507.33,1256.39,Gauteng,Online
+ORD00564,2025-08-10,C0026,P005,Office Chair,Furniture,3,2726.6,0.0,1849.95,8179.8,2629.95,Free State,In-store
+ORD00565,2025-05-15,C0247,P002,Wireless Mouse,Electronics,1,257.91,0.0,194.92,257.91,62.99,Free State,Online
+ORD00566,2025-09-07,C0127,P007,Notebook Pack,Stationery,2,86.58,0.0,64.82,173.16,43.52,Western Cape,Online
+ORD00567,2025-05-17,C0217,P007,Notebook Pack,Stationery,1,79.42,0.15,58.09,67.51,9.42,KwaZulu-Natal,In-store
+ORD00568,2025-04-08,C0180,P006,Desk,Furniture,1,4381.23,0.05,2609.89,4162.17,1552.28,Free State,In-store
+ORD00569,2025-11-16,C0080,P003,Keyboard,Electronics,1,430.81,0.15,316.67,366.19,49.52,Gauteng,Online
+ORD00570,2025-01-28,C0008,P004,Monitor,Electronics,4,3388.8,0.15,2614.24,11521.92,1064.96,KwaZulu-Natal,Online
+ORD00571,2025-06-06,C0133,P008,Printer Paper,Stationery,2,114.22,0.0,69.36,228.44,89.72,Free State,In-store
+ORD00572,2025-11-15,C0023,P012,Desk Lamp,Furniture,5,534.0,0.05,348.0,2536.5,796.5,KwaZulu-Natal,Online
+ORD00573,2025-01-31,C0005,P005,Office Chair,Furniture,1,2697.53,0.05,1822.29,2562.65,740.36,Gauteng,In-store
+ORD00574,2025-12-05,C0150,P005,Office Chair,Furniture,2,2737.38,0.15,1585.3,4653.55,1482.95,Eastern Cape,Online
+ORD00575,2025-07-14,C0046,P009,Water Bottle,Accessories,5,174.69,0.0,136.96,873.45,188.65,Western Cape,Online
+ORD00576,2025-09-14,C0157,P008,Printer Paper,Stationery,2,101.9,0.1,81.42,183.42,20.58,KwaZulu-Natal,In-store
+ORD00577,2025-07-21,C0121,P012,Desk Lamp,Furniture,1,507.68,0.0,364.93,507.68,142.75,Free State,In-store
+ORD00578,2025-02-01,C0144,P011,Headphones,Electronics,1,1025.99,0.0,838.64,1025.99,187.35,Western Cape,Online
+ORD00579,2025-06-24,C0117,P007,Notebook Pack,Stationery,2,83.4,0.0,67.5,166.8,31.8,Eastern Cape,Online
+ORD00580,2025-10-21,C0068,P003,Keyboard,Electronics,1,457.59,0.0,307.17,457.59,150.42,Western Cape,Online
+ORD00581,2025-10-25,C0070,P009,Water Bottle,Accessories,2,169.58,0.0,124.79,339.16,89.58,Eastern Cape,Online
+ORD00582,2025-12-02,C0061,P010,Backpack,Accessories,4,655.96,0.0,528.78,2623.84,508.72,Western Cape,In-store
+ORD00583,2025-03-16,C0156,P012,Desk Lamp,Furniture,1,559.34,0.0,452.8,559.34,106.54,Eastern Cape,In-store
+ORD00584,2025-03-19,C0137,P004,Monitor,Electronics,1,3334.37,0.0,2384.86,3334.37,949.51,Free State,Online
+ORD00585,2025-11-02,C0069,P004,Monitor,Electronics,1,2984.69,0.0,2270.02,2984.69,714.67,Free State,In-store
+ORD00586,2025-12-31,C0099,P011,Headphones,Electronics,1,948.7,0.15,557.01,806.39,249.38,Western Cape,Online
+ORD00587,2025-07-29,C0104,P001,Laptop,Electronics,4,11945.11,0.2,8735.0,38224.35,3284.35,Western Cape,Online
+ORD00588,2025-04-01,C0127,P008,Printer Paper,Stationery,3,106.92,0.0,72.01,320.76,104.73,Eastern Cape,In-store
+ORD00589,2025-01-22,C0020,P010,Backpack,Accessories,3,630.54,0.0,450.9,1891.62,538.92,Free State,Online
+ORD00590,2025-08-20,C0203,P008,Printer Paper,Stationery,3,118.73,0.0,81.93,356.19,110.4,Gauteng,In-store
+ORD00591,2025-09-22,C0147,P011,Headphones,Electronics,5,940.81,0.0,742.1,4704.05,993.55,Eastern Cape,Online
+ORD00592,2025-08-05,C0232,P005,Office Chair,Furniture,2,2807.6,0.0,1652.01,5615.2,2311.18,Gauteng,Online
+ORD00593,2025-04-03,C0231,P010,Backpack,Accessories,4,612.07,0.05,404.98,2325.87,705.95,Gauteng,Online
+ORD00594,2025-08-21,C0166,P010,Backpack,Accessories,4,689.79,0.15,396.18,2345.29,760.57,Western Cape,Online
+ORD00595,2025-02-16,C0082,P002,Wireless Mouse,Electronics,2,233.41,0.05,172.95,443.48,97.58,Eastern Cape,In-store
+ORD00596,2025-01-23,C0075,P003,Keyboard,Electronics,4,461.49,0.05,272.52,1753.66,663.58,Western Cape,Online
+ORD00597,2025-08-03,C0061,P005,Office Chair,Furniture,1,2775.92,0.1,1996.28,2498.33,502.05,Western Cape,Online
+ORD00598,2025-01-02,C0003,P010,Backpack,Accessories,3,649.75,0.0,444.84,1949.25,614.73,Free State,In-store
+ORD00599,2025-05-02,C0004,P004,Monitor,Electronics,2,3154.0,0.0,1802.32,6308.0,2703.36,Western Cape,In-store
+ORD00600,2025-11-14,C0179,P011,Headphones,Electronics,2,881.44,0.1,520.08,1586.59,546.43,Gauteng,Online
+ORD00601,2025-01-17,C0056,P011,Headphones,Electronics,2,924.33,0.05,530.27,1756.23,695.69,Eastern Cape,Online
+ORD00602,2025-03-24,C0091,P011,Headphones,Electronics,1,980.38,0.05,690.69,931.36,240.67,Eastern Cape,In-store
+ORD00603,2025-01-19,C0219,P002,Wireless Mouse,Electronics,3,265.9,0.0,205.13,797.7,182.31,Free State,Online
+ORD00604,2025-05-30,C0108,P008,Printer Paper,Stationery,1,106.03,0.05,73.41,100.73,27.32,Western Cape,Online
+ORD00605,2025-02-25,C0148,P010,Backpack,Accessories,2,700.67,0.05,476.87,1331.27,377.53,Eastern Cape,In-store
+ORD00606,2025-05-13,C0255,P009,Water Bottle,Accessories,2,192.3,0.05,137.66,365.37,90.05,Free State,In-store
+ORD00607,2025-09-10,C0061,P003,Keyboard,Electronics,4,434.92,0.0,261.93,1739.68,691.96,Gauteng,In-store
+ORD00608,2025-11-17,C0024,P002,Wireless Mouse,Electronics,3,254.61,0.0,168.54,763.83,258.21,KwaZulu-Natal,In-store
+ORD00609,2025-10-14,C0035,P011,Headphones,Electronics,1,978.88,0.05,605.63,929.94,324.31,KwaZulu-Natal,In-store
+ORD00610,2025-09-17,C0015,P009,Water Bottle,Accessories,1,185.35,0.0,119.03,185.35,66.32,Western Cape,Online
+ORD00611,2025-06-19,C0070,P006,Desk,Furniture,4,4182.86,0.0,2340.73,16731.44,7368.52,Eastern Cape,Online
+ORD00612,2025-11-18,C0212,P008,Printer Paper,Stationery,4,107.1,0.0,81.58,428.4,102.08,Gauteng,In-store
+ORD00613,2025-10-17,C0170,P012,Desk Lamp,Furniture,2,479.96,0.05,338.8,911.92,234.32,KwaZulu-Natal,Online
+ORD00614,2025-03-18,C0085,P005,Office Chair,Furniture,3,2744.11,0.0,1905.11,8232.33,2517.0,Free State,In-store
+ORD00615,2025-04-06,C0017,P010,Backpack,Accessories,1,630.06,0.1,492.46,567.05,74.59,KwaZulu-Natal,In-store
+ORD00616,2025-02-14,C0155,P008,Printer Paper,Stationery,3,115.8,0.0,73.15,347.4,127.95,Western Cape,Online
+ORD00617,2025-07-11,C0248,P001,Laptop,Electronics,3,12387.55,0.15,6896.55,31588.25,10898.6,Free State,Online
+ORD00618,2025-04-08,C0074,P006,Desk,Furniture,4,4215.88,0.1,3201.51,15177.17,2371.13,Gauteng,Online
+ORD00619,2025-04-16,C0160,P012,Desk Lamp,Furniture,1,550.35,0.0,319.91,550.35,230.44,Gauteng,Online
+ORD00620,2025-06-20,C0012,P008,Printer Paper,Stationery,4,114.68,0.0,86.16,458.72,114.08,Free State,In-store
+ORD00621,2025-11-24,C0226,P004,Monitor,Electronics,1,3085.64,0.0,1962.99,3085.64,1122.65,Gauteng,In-store
+ORD00622,2025-03-18,C0106,P003,Keyboard,Electronics,1,458.85,0.0,316.05,458.85,142.8,Free State,In-store
+ORD00623,2025-10-09,C0088,P006,Desk,Furniture,1,4404.29,0.15,3105.03,3743.65,638.62,Gauteng,In-store
+ORD00624,2025-11-10,C0026,P006,Desk,Furniture,2,3883.48,0.0,3083.05,7766.96,1600.86,Gauteng,In-store
+ORD00625,2025-01-28,C0229,P002,Wireless Mouse,Electronics,1,253.84,0.0,180.24,253.84,73.6,Free State,In-store
+ORD00626,2025-06-09,C0239,P006,Desk,Furniture,3,4314.82,0.1,2994.66,11650.01,2666.03,Free State,Online
+ORD00627,2025-02-17,C0239,P012,Desk Lamp,Furniture,2,535.35,0.0,397.1,1070.7,276.5,Eastern Cape,Online
+ORD00628,2025-04-25,C0170,P003,Keyboard,Electronics,3,479.73,0.05,314.64,1367.23,423.31,KwaZulu-Natal,In-store
+ORD00629,2025-09-07,C0145,P001,Laptop,Electronics,1,12457.3,0.0,9696.23,12457.3,2761.07,KwaZulu-Natal,Online
+ORD00630,2025-09-18,C0037,P002,Wireless Mouse,Electronics,1,234.28,0.1,164.03,210.85,46.82,KwaZulu-Natal,In-store
+ORD00631,2025-07-25,C0197,P010,Backpack,Accessories,1,654.99,0.05,532.47,622.24,89.77,Gauteng,In-store
+ORD00632,2025-04-17,C0121,P012,Desk Lamp,Furniture,2,514.62,0.1,392.44,926.32,141.44,Western Cape,Online
+ORD00633,2025-12-31,C0050,P010,Backpack,Accessories,3,659.99,0.0,420.98,1979.97,717.03,Eastern Cape,Online
+ORD00634,2025-06-07,C0195,P007,Notebook Pack,Stationery,1,89.27,0.0,67.69,89.27,21.58,KwaZulu-Natal,In-store
+ORD00635,2025-11-27,C0001,P011,Headphones,Electronics,1,895.12,0.0,632.68,895.12,262.44,Western Cape,Online
+ORD00636,2025-08-20,C0163,P009,Water Bottle,Accessories,1,178.48,0.05,108.07,169.56,61.49,KwaZulu-Natal,In-store
+ORD00637,2025-08-11,C0207,P012,Desk Lamp,Furniture,5,485.83,0.0,268.27,2429.15,1087.8,Western Cape,In-store
+ORD00638,2025-02-01,C0184,P006,Desk,Furniture,4,3864.57,0.2,2709.87,12366.62,1527.14,Gauteng,In-store
+ORD00639,2025-01-16,C0208,P004,Monitor,Electronics,1,3264.11,0.05,2422.55,3100.9,678.35,Eastern Cape,In-store
+ORD00640,2025-10-07,C0185,P004,Monitor,Electronics,2,3040.37,0.0,1987.92,6080.74,2104.9,Eastern Cape,Online
+ORD00641,2025-05-28,C0250,P011,Headphones,Electronics,1,972.56,0.0,572.72,972.56,399.84,Eastern Cape,Online
+ORD00642,2025-02-13,C0218,P003,Keyboard,Electronics,2,446.83,0.0,340.94,893.66,211.78,Free State,Online
+ORD00643,2025-08-21,C0218,P009,Water Bottle,Accessories,1,176.68,0.1,107.94,159.01,51.07,Free State,Online
+ORD00644,2025-10-23,C0188,P008,Printer Paper,Stationery,3,110.03,0.0,72.72,330.09,111.93,Gauteng,Online
+ORD00645,2025-10-18,C0073,P008,Printer Paper,Stationery,2,109.67,0.0,80.76,219.34,57.82,Free State,In-store
+ORD00646,2025-08-27,C0040,P009,Water Bottle,Accessories,1,168.15,0.15,113.93,142.93,29.0,Free State,In-store
+ORD00647,2025-11-10,C0241,P001,Laptop,Electronics,4,11521.57,0.0,7749.29,46086.28,15089.12,Free State,In-store
+ORD00648,2025-08-04,C0156,P006,Desk,Furniture,5,4058.35,0.1,2270.8,18262.58,6908.58,Free State,In-store
+ORD00649,2025-02-01,C0014,P011,Headphones,Electronics,2,881.85,0.0,720.82,1763.7,322.06,KwaZulu-Natal,In-store
+ORD00650,2025-02-12,C0144,P003,Keyboard,Electronics,2,434.01,0.15,254.24,737.82,229.34,KwaZulu-Natal,In-store
+ORD00651,2025-01-08,C0229,P012,Desk Lamp,Furniture,1,527.64,0.0,311.73,527.64,215.91,KwaZulu-Natal,Online
+ORD00652,2025-05-14,C0044,P012,Desk Lamp,Furniture,1,522.28,0.0,291.92,522.28,230.36,Western Cape,Online
+ORD00653,2025-09-11,C0108,P007,Notebook Pack,Stationery,3,84.19,0.0,60.8,252.57,70.17,Free State,In-store
+ORD00654,2025-01-28,C0244,P011,Headphones,Electronics,1,881.98,0.1,595.59,793.78,198.19,KwaZulu-Natal,In-store
+ORD00655,2025-09-30,C0223,P004,Monitor,Electronics,1,3186.99,0.1,1877.74,2868.29,990.55,Gauteng,In-store
+ORD00656,2025-08-18,C0182,P007,Notebook Pack,Stationery,2,87.49,0.2,49.09,139.98,41.8,Eastern Cape,In-store
+ORD00657,2025-06-21,C0124,P005,Office Chair,Furniture,1,2869.15,0.0,1881.05,2869.15,988.1,Free State,Online
+ORD00658,2025-09-24,C0005,P006,Desk,Furniture,2,4074.52,0.2,2252.62,6519.23,2013.99,Gauteng,Online
+ORD00659,2025-07-30,C0129,P002,Wireless Mouse,Electronics,2,244.06,0.05,182.02,463.71,99.67,Western Cape,Online
+ORD00660,2025-01-13,C0063,P010,Backpack,Accessories,1,666.29,0.15,516.76,566.35,49.59,Gauteng,Online
+ORD00661,2025-11-06,C0095,P003,Keyboard,Electronics,1,460.65,0.1,353.26,414.58,61.32,Gauteng,Online
+ORD00662,2025-05-10,C0142,P005,Office Chair,Furniture,2,2862.17,0.15,2287.24,4865.69,291.21,Eastern Cape,In-store
+ORD00663,2025-05-12,C0031,P003,Keyboard,Electronics,3,418.49,0.0,274.08,1255.47,433.23,KwaZulu-Natal,In-store
+ORD00664,2025-04-02,C0252,P008,Printer Paper,Stationery,1,104.73,0.2,68.7,83.78,15.08,Gauteng,Online
+ORD00665,2025-10-04,C0053,P007,Notebook Pack,Stationery,1,90.61,0.05,67.34,86.08,18.74,Gauteng,Online
+ORD00666,2025-02-06,C0001,P010,Backpack,Accessories,2,599.95,0.1,410.59,1079.91,258.73,Gauteng,In-store
+ORD00667,2025-05-17,C0252,P003,Keyboard,Electronics,2,455.37,0.15,313.82,774.13,146.49,Eastern Cape,In-store
+ORD00668,2025-07-26,C0247,P012,Desk Lamp,Furniture,3,523.34,0.1,288.3,1413.02,548.12,Gauteng,In-store
+ORD00669,2025-06-20,C0188,P011,Headphones,Electronics,1,1025.55,0.0,743.23,1025.55,282.32,Free State,In-store
+ORD00670,2025-02-11,C0197,P008,Printer Paper,Stationery,3,104.77,0.0,73.31,314.31,94.38,Western Cape,In-store
+ORD00671,2025-12-23,C0225,P007,Notebook Pack,Stationery,4,83.09,0.05,47.6,315.74,125.34,Western Cape,Online
+ORD00672,2025-01-19,C0158,P004,Monitor,Electronics,1,3066.1,0.2,2008.2,2452.88,444.68,Eastern Cape,In-store
+ORD00673,2025-01-09,C0109,P001,Laptop,Electronics,1,12942.02,0.0,8535.1,12942.02,4406.92,Free State,In-store
+ORD00674,2025-12-14,C0073,P009,Water Bottle,Accessories,1,192.23,0.05,107.64,182.62,74.98,Eastern Cape,Online
+ORD00675,2025-08-30,C0026,P010,Backpack,Accessories,1,611.58,0.1,364.81,550.42,185.61,KwaZulu-Natal,Online
+ORD00676,2025-08-22,C0255,P010,Backpack,Accessories,1,683.05,0.05,395.29,648.9,253.61,Free State,Online
+ORD00677,2025-02-02,C0167,P004,Monitor,Electronics,1,3446.88,0.1,2527.14,3102.19,575.05,Gauteng,Online
+ORD00678,2025-06-14,C0073,P004,Monitor,Electronics,3,3115.78,0.05,1815.26,8879.97,3434.19,Eastern Cape,Online
+ORD00679,2025-12-23,C0052,P006,Desk,Furniture,2,4486.05,0.0,2516.62,8972.1,3938.86,Free State,In-store
+ORD00680,2025-03-22,C0146,P001,Laptop,Electronics,3,11514.45,0.0,9212.22,34543.35,6906.69,Eastern Cape,In-store
+ORD00681,2025-12-21,C0090,P003,Keyboard,Electronics,1,451.66,0.05,298.66,429.08,130.42,Free State,Online
+ORD00682,2025-11-02,C0155,P003,Keyboard,Electronics,2,420.34,0.05,324.99,798.65,148.67,KwaZulu-Natal,In-store
+ORD00683,2025-01-03,C0186,P009,Water Bottle,Accessories,1,180.87,0.0,104.15,180.87,76.72,Free State,Online
+ORD00684,2025-08-26,C0243,P011,Headphones,Electronics,2,903.45,0.0,691.22,1806.9,424.46,Eastern Cape,Online
+ORD00685,2025-03-23,C0129,P011,Headphones,Electronics,4,929.36,0.0,563.74,3717.44,1462.48,KwaZulu-Natal,In-store
+ORD00686,2025-01-23,C0249,P002,Wireless Mouse,Electronics,3,237.04,0.15,180.64,604.45,62.53,Free State,Online
+ORD00687,2025-02-06,C0167,P004,Monitor,Electronics,2,3110.9,0.05,1877.93,5910.71,2154.85,Western Cape,Online
+ORD00688,2025-06-16,C0113,P004,Monitor,Electronics,1,3389.38,0.1,2207.82,3050.44,842.62,Gauteng,In-store
+ORD00689,2025-10-27,C0092,P008,Printer Paper,Stationery,1,105.0,0.0,75.03,105.0,29.97,Eastern Cape,In-store
+ORD00690,2025-03-11,C0066,P008,Printer Paper,Stationery,2,118.37,0.05,71.57,224.9,81.76,Gauteng,Online
+ORD00691,2025-05-24,C0113,P003,Keyboard,Electronics,1,444.11,0.0,335.43,444.11,108.68,KwaZulu-Natal,Online
+ORD00692,2025-11-23,C0211,P010,Backpack,Accessories,4,655.49,0.05,401.17,2490.86,886.18,Free State,In-store
+ORD00693,2025-04-21,C0127,P010,Backpack,Accessories,2,599.51,0.0,399.03,1199.02,400.96,Western Cape,In-store
+ORD00694,2025-08-11,C0003,P010,Backpack,Accessories,1,696.41,0.15,554.84,591.95,37.11,Eastern Cape,Online
+ORD00695,2025-01-21,C0051,P008,Printer Paper,Stationery,3,108.69,0.0,71.35,326.07,112.02,Eastern Cape,In-store
+ORD00696,2025-05-04,C0068,P002,Wireless Mouse,Electronics,2,259.27,0.0,209.1,518.54,100.34,KwaZulu-Natal,In-store
+ORD00697,2025-05-03,C0236,P011,Headphones,Electronics,5,975.69,0.0,579.25,4878.45,1982.2,Free State,Online
+ORD00698,2025-08-21,C0190,P008,Printer Paper,Stationery,3,108.33,0.15,82.68,276.24,28.2,Eastern Cape,Online
+ORD00699,2025-11-18,C0139,P002,Wireless Mouse,Electronics,1,251.24,0.05,158.3,238.68,80.38,Free State,Online
+ORD00700,2025-12-17,C0187,P002,Wireless Mouse,Electronics,2,267.29,0.0,184.16,534.58,166.26,Gauteng,Online
+ORD00701,2025-07-16,C0035,P006,Desk,Furniture,2,4110.24,0.0,2979.95,8220.48,2260.58,Free State,Online
+ORD00702,2025-03-12,C0108,P006,Desk,Furniture,1,4185.55,0.0,3363.38,4185.55,822.17,Western Cape,In-store
+ORD00703,2025-06-30,C0232,P005,Office Chair,Furniture,2,2600.4,0.0,1691.98,5200.8,1816.84,Eastern Cape,Online
+ORD00704,2025-08-29,C0189,P012,Desk Lamp,Furniture,2,553.23,0.1,371.79,995.81,252.23,Gauteng,Online
+ORD00705,2025-08-23,C0056,P002,Wireless Mouse,Electronics,1,241.53,0.15,195.23,205.3,10.07,Western Cape,In-store
+ORD00706,2025-02-27,C0012,P012,Desk Lamp,Furniture,1,495.39,0.0,399.81,495.39,95.58,KwaZulu-Natal,In-store
+ORD00707,2025-12-16,C0011,P009,Water Bottle,Accessories,4,177.7,0.0,133.13,710.8,178.28,KwaZulu-Natal,Online
+ORD00708,2025-02-02,C0211,P001,Laptop,Electronics,3,13394.9,0.0,9698.73,40184.7,11088.51,Free State,In-store
+ORD00709,2025-12-02,C0228,P011,Headphones,Electronics,3,975.21,0.0,675.96,2925.63,897.75,Eastern Cape,In-store
+ORD00710,2025-10-18,C0191,P003,Keyboard,Electronics,4,470.83,0.0,287.79,1883.32,732.16,KwaZulu-Natal,Online
+ORD00711,2025-03-17,C0147,P006,Desk,Furniture,1,4279.72,0.2,2539.64,3423.78,884.14,Western Cape,Online
+ORD00712,2025-12-29,C0163,P012,Desk Lamp,Furniture,4,491.82,0.1,286.03,1770.55,626.43,Free State,Online
+ORD00713,2025-08-14,C0177,P005,Office Chair,Furniture,1,2892.8,0.0,2110.87,2892.8,781.93,Western Cape,In-store
+ORD00714,2025-08-18,C0256,P009,Water Bottle,Accessories,5,169.1,0.0,94.14,845.5,374.8,Western Cape,In-store
+ORD00715,2025-06-13,C0152,P003,Keyboard,Electronics,1,484.24,0.1,309.65,435.82,126.17,Eastern Cape,In-store
+ORD00716,2025-10-21,C0058,P011,Headphones,Electronics,1,1011.85,0.05,677.3,961.26,283.96,Eastern Cape,Online
+ORD00717,2025-03-13,C0229,P011,Headphones,Electronics,2,935.05,0.0,726.57,1870.1,416.96,KwaZulu-Natal,Online
+ORD00718,2025-06-17,C0143,P001,Laptop,Electronics,2,12552.87,0.0,9552.06,25105.74,6001.62,Western Cape,Online
+ORD00719,2025-02-12,C0202,P009,Water Bottle,Accessories,3,193.18,0.05,157.15,550.56,79.11,Western Cape,In-store
+ORD00720,2025-06-12,C0076,P010,Backpack,Accessories,2,692.48,0.15,448.37,1177.22,280.48,Eastern Cape,In-store
+ORD00721,2025-07-17,C0045,P006,Desk,Furniture,1,4071.03,0.0,2728.83,4071.03,1342.2,Western Cape,In-store
+ORD00722,2025-08-01,C0213,P008,Printer Paper,Stationery,1,118.28,0.1,78.59,106.45,27.86,Western Cape,Online
+ORD00723,2025-03-15,C0193,P004,Monitor,Electronics,1,3212.95,0.2,2058.1,2570.36,512.26,Gauteng,Online
+ORD00724,2025-07-29,C0071,P011,Headphones,Electronics,4,958.48,0.0,710.97,3833.92,990.04,Western Cape,Online
+ORD00725,2025-07-15,C0156,P005,Office Chair,Furniture,2,2946.16,0.0,2284.27,5892.32,1323.78,Eastern Cape,In-store
+ORD00726,2025-04-25,C0242,P001,Laptop,Electronics,3,12100.34,0.0,8747.94,36301.02,10057.2,Gauteng,In-store
+ORD00727,2025-08-02,C0142,P003,Keyboard,Electronics,2,431.62,0.05,251.3,820.08,317.48,Eastern Cape,Online
+ORD00728,2025-11-03,C0244,P012,Desk Lamp,Furniture,1,514.68,0.0,318.91,514.68,195.77,Gauteng,In-store
+ORD00729,2025-09-20,C0164,P012,Desk Lamp,Furniture,2,491.95,0.1,278.34,885.51,328.83,Eastern Cape,Online
+ORD00730,2025-07-02,C0025,P003,Keyboard,Electronics,1,459.81,0.0,371.48,459.81,88.33,KwaZulu-Natal,In-store
+ORD00731,2025-09-29,C0049,P011,Headphones,Electronics,4,990.5,0.0,593.78,3962.0,1586.88,Free State,Online
+ORD00732,2025-10-06,C0186,P006,Desk,Furniture,3,4324.3,0.1,2729.89,11675.61,3485.94,Gauteng,In-store
+ORD00733,2025-03-15,C0084,P001,Laptop,Electronics,1,13057.62,0.0,8634.2,13057.62,4423.42,Gauteng,Online
+ORD00734,2025-03-21,C0059,P009,Water Bottle,Accessories,1,191.44,0.0,137.0,191.44,54.44,Eastern Cape,In-store
+ORD00735,2025-02-09,C0186,P002,Wireless Mouse,Electronics,3,249.18,0.15,158.01,635.41,161.38,Western Cape,In-store
+ORD00736,2025-11-02,C0061,P009,Water Bottle,Accessories,3,186.04,0.0,103.77,558.12,246.81,Western Cape,Online
+ORD00737,2025-12-22,C0218,P003,Keyboard,Electronics,2,429.11,0.0,349.68,858.22,158.86,Gauteng,Online
+ORD00738,2025-01-10,C0031,P008,Printer Paper,Stationery,3,103.1,0.0,78.78,309.3,72.96,Eastern Cape,Online
+ORD00739,2025-05-10,C0106,P001,Laptop,Electronics,1,13009.1,0.05,9903.05,12358.65,2455.6,Free State,Online
+ORD00740,2025-04-05,C0179,P011,Headphones,Electronics,1,1002.57,0.0,806.37,1002.57,196.2,KwaZulu-Natal,Online
+ORD00741,2025-09-14,C0008,P012,Desk Lamp,Furniture,2,484.09,0.0,373.37,968.18,221.44,Free State,Online
+ORD00742,2025-04-09,C0110,P005,Office Chair,Furniture,1,2577.94,0.1,1922.74,2320.15,397.41,Free State,In-store
+ORD00743,2025-07-07,C0182,P012,Desk Lamp,Furniture,2,558.08,0.0,334.19,1116.16,447.78,Eastern Cape,In-store
+ORD00744,2025-04-20,C0057,P009,Water Bottle,Accessories,1,193.96,0.0,113.15,193.96,80.81,Free State,Online
+ORD00745,2025-09-11,C0060,P006,Desk,Furniture,2,3891.29,0.05,2484.94,7393.45,2423.57,Eastern Cape,In-store
+ORD00746,2025-08-22,C0209,P010,Backpack,Accessories,3,685.47,0.05,418.81,1953.59,697.16,KwaZulu-Natal,In-store
+ORD00747,2025-04-07,C0007,P002,Wireless Mouse,Electronics,4,267.56,0.1,173.7,963.22,268.42,Eastern Cape,Online
+ORD00748,2025-07-22,C0053,P008,Printer Paper,Stationery,2,103.3,0.05,67.83,196.27,60.61,Western Cape,Online
+ORD00749,2025-07-06,C0218,P004,Monitor,Electronics,1,3451.22,0.05,2012.56,3278.66,1266.1,Eastern Cape,In-store
+ORD00750,2025-10-25,C0244,P010,Backpack,Accessories,1,664.96,0.1,437.59,598.46,160.87,Free State,In-store
+ORD00751,2025-09-06,C0255,P009,Water Bottle,Accessories,1,168.71,0.1,104.21,151.84,47.63,Western Cape,Online
+ORD00752,2025-01-16,C0092,P002,Wireless Mouse,Electronics,3,249.93,0.1,139.27,674.81,257.0,Eastern Cape,In-store
+ORD00753,2025-03-20,C0253,P005,Office Chair,Furniture,2,2610.28,0.0,1965.37,5220.56,1289.82,Eastern Cape,Online
+ORD00754,2025-05-31,C0010,P011,Headphones,Electronics,2,956.45,0.0,735.09,1912.9,442.72,Gauteng,In-store
+ORD00755,2025-03-02,C0091,P007,Notebook Pack,Stationery,2,84.22,0.15,47.14,143.17,48.89,Free State,In-store
+ORD00756,2025-12-28,C0057,P003,Keyboard,Electronics,2,465.53,0.0,317.31,931.06,296.44,Free State,In-store
+ORD00757,2025-12-04,C0260,P009,Water Bottle,Accessories,2,179.31,0.05,139.98,340.69,60.73,Gauteng,In-store
+ORD00758,2025-05-15,C0146,P008,Printer Paper,Stationery,2,113.11,0.0,85.62,226.22,54.98,KwaZulu-Natal,Online
+ORD00759,2025-01-15,C0014,P010,Backpack,Accessories,1,634.28,0.1,475.94,570.85,94.91,KwaZulu-Natal,In-store
+ORD00760,2025-02-19,C0127,P007,Notebook Pack,Stationery,1,82.98,0.0,60.45,82.98,22.53,Western Cape,In-store
+ORD00761,2025-10-31,C0011,P002,Wireless Mouse,Electronics,4,242.2,0.0,155.29,968.8,347.64,Free State,In-store
+ORD00762,2025-01-20,C0011,P008,Printer Paper,Stationery,2,110.26,0.0,73.18,220.52,74.16,Eastern Cape,Online
+ORD00763,2025-06-12,C0106,P007,Notebook Pack,Stationery,2,79.53,0.0,54.23,159.06,50.6,KwaZulu-Natal,In-store
+ORD00764,2025-09-15,C0255,P011,Headphones,Electronics,1,929.23,0.05,620.46,882.77,262.31,Gauteng,Online
+ORD00765,2025-05-28,C0048,P005,Office Chair,Furniture,1,2756.11,0.2,1683.95,2204.89,520.94,Free State,Online
+ORD00766,2025-10-31,C0178,P006,Desk,Furniture,1,4220.87,0.05,2808.22,4009.83,1201.61,Gauteng,In-store
+ORD00767,2025-09-16,C0233,P005,Office Chair,Furniture,1,2665.63,0.0,1755.64,2665.63,909.99,Free State,Online
+ORD00768,2025-01-10,C0240,P011,Headphones,Electronics,2,961.68,0.15,584.22,1634.86,466.42,KwaZulu-Natal,In-store
+ORD00769,2025-10-17,C0078,P012,Desk Lamp,Furniture,2,508.71,0.0,300.08,1017.42,417.26,KwaZulu-Natal,In-store
+ORD00770,2025-07-30,C0137,P006,Desk,Furniture,3,4290.0,0.15,3339.38,10939.5,921.36,KwaZulu-Natal,Online
+ORD00771,2025-05-12,C0126,P011,Headphones,Electronics,2,891.26,0.0,536.38,1782.52,709.76,KwaZulu-Natal,In-store
+ORD00772,2025-09-06,C0140,P009,Water Bottle,Accessories,5,191.68,0.0,115.88,958.4,379.0,Western Cape,Online
+ORD00773,2025-05-13,C0249,P005,Office Chair,Furniture,2,2957.93,0.0,2396.58,5915.86,1122.7,Gauteng,Online
+ORD00774,2025-02-12,C0187,P006,Desk,Furniture,2,4469.19,0.15,2949.18,7597.62,1699.26,Gauteng,In-store
+ORD00775,2025-03-13,C0129,P004,Monitor,Electronics,1,3421.66,0.1,2364.12,3079.49,715.37,Eastern Cape,Online
+ORD00776,2025-05-02,C0200,P010,Backpack,Accessories,1,632.25,0.1,447.49,569.02,121.53,Western Cape,In-store
+ORD00777,2025-04-22,C0029,P003,Keyboard,Electronics,1,433.77,0.0,286.4,433.77,147.37,Eastern Cape,In-store
+ORD00778,2025-12-25,C0075,P002,Wireless Mouse,Electronics,1,257.31,0.0,208.45,257.31,48.86,KwaZulu-Natal,In-store
+ORD00779,2025-07-08,C0028,P005,Office Chair,Furniture,1,2847.41,0.2,2213.0,2277.93,64.93,Western Cape,In-store
+ORD00780,2025-10-10,C0063,P007,Notebook Pack,Stationery,1,83.13,0.2,63.95,66.5,2.55,Free State,Online
+ORD00781,2025-08-15,C0155,P007,Notebook Pack,Stationery,1,90.81,0.2,72.45,72.65,0.2,Gauteng,Online
+ORD00782,2025-06-02,C0209,P004,Monitor,Electronics,3,3168.69,0.0,2014.15,9506.07,3463.62,Gauteng,In-store
+ORD00783,2025-02-11,C0052,P008,Printer Paper,Stationery,2,116.0,0.0,86.27,232.0,59.46,Western Cape,In-store
+ORD00784,2025-09-17,C0233,P002,Wireless Mouse,Electronics,1,262.54,0.05,196.7,249.41,52.71,Gauteng,Online
+ORD00785,2025-11-25,C0103,P011,Headphones,Electronics,1,971.45,0.0,535.1,971.45,436.35,KwaZulu-Natal,In-store
+ORD00786,2025-10-22,C0067,P002,Wireless Mouse,Electronics,1,258.54,0.0,195.78,258.54,62.76,Free State,In-store
+ORD00787,2025-06-13,C0168,P008,Printer Paper,Stationery,2,105.79,0.1,77.82,190.42,34.78,KwaZulu-Natal,Online
+ORD00788,2025-02-13,C0115,P007,Notebook Pack,Stationery,1,83.33,0.0,64.61,83.33,18.72,Gauteng,Online
+ORD00789,2025-10-13,C0135,P011,Headphones,Electronics,2,887.52,0.0,598.95,1775.04,577.14,Western Cape,Online
+ORD00790,2025-07-25,C0061,P010,Backpack,Accessories,1,607.26,0.0,394.32,607.26,212.94,Gauteng,In-store
+ORD00791,2025-08-21,C0137,P011,Headphones,Electronics,2,904.88,0.0,728.82,1809.76,352.12,KwaZulu-Natal,In-store
+ORD00792,2025-07-15,C0097,P003,Keyboard,Electronics,1,429.52,0.0,331.81,429.52,97.71,Eastern Cape,Online
+ORD00793,2025-07-29,C0128,P003,Keyboard,Electronics,1,430.95,0.2,289.5,344.76,55.26,KwaZulu-Natal,In-store
+ORD00794,2025-02-13,C0109,P001,Laptop,Electronics,2,13448.8,0.15,8840.43,22862.96,5182.1,Eastern Cape,In-store
+ORD00795,2025-11-02,C0242,P005,Office Chair,Furniture,1,2599.35,0.05,2083.09,2469.38,386.29,KwaZulu-Natal,Online
+ORD00796,2025-01-03,C0068,P005,Office Chair,Furniture,2,3013.93,0.0,2203.91,6027.86,1620.04,Free State,Online
+ORD00797,2025-10-25,C0068,P003,Keyboard,Electronics,1,480.98,0.0,378.55,480.98,102.43,Gauteng,In-store
+ORD00798,2025-12-30,C0256,P009,Water Bottle,Accessories,1,174.62,0.0,142.18,174.62,32.44,KwaZulu-Natal,In-store
+ORD00799,2025-08-09,C0161,P005,Office Chair,Furniture,4,2947.66,0.0,2358.76,11790.64,2355.6,Eastern Cape,Online
+ORD00800,2025-06-11,C0226,P012,Desk Lamp,Furniture,5,490.99,0.1,383.13,2209.45,293.8,Gauteng,Online
+ORD00801,2025-03-18,C0224,P001,Laptop,Electronics,1,12020.45,0.0,8902.47,12020.45,3117.98,Gauteng,In-store
+ORD00802,2025-01-21,C0076,P008,Printer Paper,Stationery,1,109.74,0.1,74.96,98.77,23.81,Gauteng,In-store
+ORD00803,2025-02-17,C0140,P004,Monitor,Electronics,3,3030.17,0.0,2082.82,9090.51,2842.05,Free State,Online
+ORD00804,2025-10-26,C0256,P001,Laptop,Electronics,2,12332.84,0.05,7038.91,23432.4,9354.58,Gauteng,In-store
+ORD00805,2025-01-14,C0055,P005,Office Chair,Furniture,2,2752.59,0.05,1952.66,5229.92,1324.6,KwaZulu-Natal,Online
+ORD00806,2025-01-15,C0138,P002,Wireless Mouse,Electronics,2,249.19,0.1,179.33,448.54,89.88,Free State,Online
+ORD00807,2025-06-18,C0067,P001,Laptop,Electronics,2,12149.83,0.2,9082.21,19439.73,1275.31,Western Cape,Online
+ORD00808,2025-11-26,C0196,P005,Office Chair,Furniture,1,2607.68,0.0,2104.43,2607.68,503.25,Gauteng,In-store
+ORD00809,2025-05-11,C0107,P003,Keyboard,Electronics,1,442.72,0.1,245.95,398.45,152.5,Western Cape,In-store
+ORD00810,2025-07-26,C0222,P005,Office Chair,Furniture,2,2645.05,0.2,1667.99,4232.08,896.1,KwaZulu-Natal,Online
+ORD00811,2025-07-03,C0199,P011,Headphones,Electronics,1,904.38,0.0,606.18,904.38,298.2,Eastern Cape,In-store
+ORD00812,2025-10-16,C0223,P010,Backpack,Accessories,1,682.34,0.1,488.38,614.11,125.73,Eastern Cape,Online
+ORD00813,2025-01-21,C0080,P009,Water Bottle,Accessories,1,172.06,0.0,126.51,172.06,45.55,Eastern Cape,Online
+ORD00814,2025-05-29,C0066,P008,Printer Paper,Stationery,1,109.61,0.15,64.68,93.17,28.49,KwaZulu-Natal,Online
+ORD00815,2025-09-25,C0056,P007,Notebook Pack,Stationery,1,79.24,0.0,44.55,79.24,34.69,Free State,In-store
+ORD00816,2025-07-31,C0042,P002,Wireless Mouse,Electronics,2,262.51,0.1,169.57,472.52,133.38,Free State,Online
+ORD00817,2025-02-28,C0043,P012,Desk Lamp,Furniture,2,493.56,0.0,323.82,987.12,339.48,Eastern Cape,In-store
+ORD00818,2025-06-10,C0175,P010,Backpack,Accessories,2,644.79,0.1,495.27,1160.62,170.08,Western Cape,Online
+ORD00819,2025-04-05,C0010,P002,Wireless Mouse,Electronics,3,264.86,0.05,153.28,754.85,295.01,Gauteng,In-store
+ORD00820,2025-03-01,C0250,P001,Laptop,Electronics,1,12883.61,0.0,10108.1,12883.61,2775.51,KwaZulu-Natal,In-store
+ORD00821,2025-12-20,C0070,P011,Headphones,Electronics,5,996.31,0.05,571.54,4732.47,1874.77,Gauteng,Online
+ORD00822,2025-02-27,C0075,P001,Laptop,Electronics,2,11553.63,0.0,7855.33,23107.26,7396.6,Western Cape,In-store
+ORD00823,2025-11-17,C0012,P009,Water Bottle,Accessories,1,178.95,0.0,121.32,178.95,57.63,Gauteng,Online
+ORD00824,2025-03-20,C0125,P012,Desk Lamp,Furniture,2,517.63,0.2,404.86,828.21,18.49,Western Cape,In-store
+ORD00825,2025-10-19,C0213,P007,Notebook Pack,Stationery,1,86.77,0.0,64.43,86.77,22.34,Eastern Cape,In-store
+ORD00826,2025-01-19,C0250,P008,Printer Paper,Stationery,1,113.95,0.0,91.45,113.95,22.5,Western Cape,Online
+ORD00827,2025-09-28,C0214,P001,Laptop,Electronics,1,11627.02,0.0,9197.87,11627.02,2429.15,Eastern Cape,Online
+ORD00828,2025-09-11,C0148,P010,Backpack,Accessories,4,670.54,0.0,372.56,2682.16,1191.92,Western Cape,In-store
+ORD00829,2025-06-26,C0240,P008,Printer Paper,Stationery,1,117.2,0.0,75.19,117.2,42.01,Western Cape,In-store
+ORD00830,2025-12-31,C0242,P007,Notebook Pack,Stationery,4,87.35,0.1,65.37,314.46,52.98,Western Cape,Online
+ORD00831,2025-05-25,C0252,P012,Desk Lamp,Furniture,3,489.14,0.05,295.37,1394.05,507.94,Gauteng,In-store
+ORD00832,2025-09-10,C0134,P005,Office Chair,Furniture,1,3023.67,0.05,1955.93,2872.49,916.56,KwaZulu-Natal,Online
+ORD00833,2025-03-31,C0062,P009,Water Bottle,Accessories,1,178.0,0.0,127.58,178.0,50.42,Free State,Online
+ORD00834,2025-09-07,C0137,P005,Office Chair,Furniture,5,2920.68,0.1,2213.66,13143.06,2074.76,Western Cape,Online
+ORD00835,2025-12-28,C0057,P001,Laptop,Electronics,4,12414.27,0.0,9648.76,49657.08,11062.04,Gauteng,Online
+ORD00836,2025-10-15,C0186,P001,Laptop,Electronics,2,11736.12,0.0,7105.68,23472.24,9260.88,Western Cape,In-store
+ORD00837,2025-12-29,C0187,P008,Printer Paper,Stationery,3,116.52,0.0,68.94,349.56,142.74,KwaZulu-Natal,Online
+ORD00838,2025-03-04,C0243,P004,Monitor,Electronics,1,3337.74,0.0,2056.83,3337.74,1280.91,KwaZulu-Natal,In-store
+ORD00839,2025-09-16,C0126,P003,Keyboard,Electronics,1,468.35,0.0,303.2,468.35,165.15,Western Cape,In-store
+ORD00840,2025-04-27,C0186,P003,Keyboard,Electronics,3,443.47,0.0,298.84,1330.41,433.89,Gauteng,In-store
+ORD00841,2025-03-16,C0206,P001,Laptop,Electronics,2,11639.16,0.0,7464.68,23278.32,8348.96,Western Cape,In-store
+ORD00842,2025-02-01,C0030,P007,Notebook Pack,Stationery,3,86.92,0.05,68.99,247.72,40.75,Free State,In-store
+ORD00843,2025-08-03,C0161,P007,Notebook Pack,Stationery,4,90.08,0.1,67.09,324.29,55.93,KwaZulu-Natal,Online
+ORD00844,2025-05-24,C0227,P009,Water Bottle,Accessories,2,177.23,0.0,128.29,354.46,97.88,KwaZulu-Natal,In-store
+ORD00845,2025-04-12,C0065,P005,Office Chair,Furniture,1,2750.72,0.0,2046.8,2750.72,703.92,Free State,In-store
+ORD00846,2025-04-20,C0012,P002,Wireless Mouse,Electronics,2,243.63,0.0,175.81,487.26,135.64,Gauteng,In-store
+ORD00847,2025-05-04,C0191,P005,Office Chair,Furniture,2,2625.48,0.2,1486.51,4200.77,1227.75,KwaZulu-Natal,In-store
+ORD00848,2025-03-05,C0003,P001,Laptop,Electronics,3,12397.47,0.15,8734.73,31613.55,5409.36,Eastern Cape,In-store
+ORD00849,2025-05-01,C0120,P012,Desk Lamp,Furniture,5,552.81,0.05,397.74,2625.85,637.15,KwaZulu-Natal,In-store
+ORD00850,2025-05-26,C0127,P011,Headphones,Electronics,3,976.21,0.1,725.2,2635.77,460.17,Gauteng,In-store
+ORD00851,2025-09-22,C0218,P010,Backpack,Accessories,1,645.25,0.1,380.42,580.73,200.31,Eastern Cape,Online
+ORD00852,2025-02-17,C0207,P001,Laptop,Electronics,1,11929.57,0.0,6812.73,11929.57,5116.84,Free State,In-store
+ORD00853,2025-05-16,C0251,P010,Backpack,Accessories,2,643.77,0.0,515.9,1287.54,255.74,Eastern Cape,Online
+ORD00854,2025-03-15,C0061,P009,Water Bottle,Accessories,1,169.33,0.1,125.34,152.4,27.06,Western Cape,In-store
+ORD00855,2025-08-31,C0210,P001,Laptop,Electronics,3,12238.66,0.15,9876.5,31208.58,1579.08,Gauteng,Online
+ORD00856,2025-07-09,C0192,P010,Backpack,Accessories,1,610.25,0.0,385.88,610.25,224.37,KwaZulu-Natal,In-store
+ORD00857,2025-09-06,C0157,P001,Laptop,Electronics,3,12679.25,0.0,7140.14,38037.75,16617.33,KwaZulu-Natal,Online
+ORD00858,2025-04-04,C0214,P012,Desk Lamp,Furniture,2,507.41,0.0,398.32,1014.82,218.18,Eastern Cape,In-store
+ORD00859,2025-10-17,C0068,P008,Printer Paper,Stationery,4,109.56,0.1,81.56,394.42,68.18,Western Cape,In-store
+ORD00860,2025-08-19,C0210,P011,Headphones,Electronics,1,923.43,0.15,707.3,784.92,77.62,Eastern Cape,Online
+ORD00861,2025-07-22,C0046,P006,Desk,Furniture,2,4462.11,0.2,3340.77,7139.38,457.84,Western Cape,Online
+ORD00862,2025-10-20,C0044,P011,Headphones,Electronics,3,959.28,0.1,559.66,2590.06,911.08,Western Cape,Online
+ORD00863,2025-10-19,C0093,P009,Water Bottle,Accessories,1,191.43,0.0,111.5,191.43,79.93,Gauteng,In-store
+ORD00864,2025-04-16,C0165,P004,Monitor,Electronics,3,3240.73,0.1,1856.47,8749.97,3180.56,Eastern Cape,Online
+ORD00865,2025-09-09,C0196,P001,Laptop,Electronics,1,11548.11,0.0,7997.45,11548.11,3550.66,KwaZulu-Natal,Online
+ORD00866,2025-02-28,C0079,P002,Wireless Mouse,Electronics,2,237.31,0.0,179.75,474.62,115.12,KwaZulu-Natal,In-store
+ORD00867,2025-12-14,C0153,P003,Keyboard,Electronics,1,427.06,0.2,317.13,341.65,24.52,Eastern Cape,Online
+ORD00868,2025-06-13,C0062,P003,Keyboard,Electronics,1,441.04,0.0,341.14,441.04,99.9,Gauteng,Online
+ORD00869,2025-05-03,C0059,P010,Backpack,Accessories,2,676.25,0.0,442.24,1352.5,468.02,KwaZulu-Natal,Online
+ORD00870,2025-06-12,C0010,P008,Printer Paper,Stationery,2,101.71,0.0,73.34,203.42,56.74,KwaZulu-Natal,Online
+ORD00871,2025-05-07,C0257,P009,Water Bottle,Accessories,2,181.97,0.0,122.0,363.94,119.94,Western Cape,Online
+ORD00872,2025-07-11,C0232,P009,Water Bottle,Accessories,5,181.08,0.1,120.31,814.86,213.31,Gauteng,Online
+ORD00873,2025-08-26,C0247,P010,Backpack,Accessories,1,598.06,0.2,479.67,478.45,-1.22,KwaZulu-Natal,In-store
+ORD00874,2025-12-15,C0145,P007,Notebook Pack,Stationery,5,81.09,0.1,63.01,364.91,49.86,Gauteng,Online
+ORD00875,2025-10-01,C0144,P010,Backpack,Accessories,1,670.64,0.0,519.23,670.64,151.41,Eastern Cape,Online
+ORD00876,2025-11-09,C0134,P009,Water Bottle,Accessories,4,185.24,0.0,119.02,740.96,264.88,Eastern Cape,In-store
+ORD00877,2025-05-06,C0009,P011,Headphones,Electronics,5,943.89,0.0,671.93,4719.45,1359.8,Western Cape,Online
+ORD00878,2025-11-08,C0251,P008,Printer Paper,Stationery,1,104.25,0.0,72.98,104.25,31.27,Eastern Cape,Online
+ORD00879,2025-11-29,C0064,P011,Headphones,Electronics,1,1000.48,0.0,731.69,1000.48,268.79,KwaZulu-Natal,In-store
+ORD00880,2025-11-04,C0064,P006,Desk,Furniture,1,4409.58,0.1,3596.56,3968.62,372.06,Eastern Cape,In-store
+ORD00881,2025-04-09,C0184,P008,Printer Paper,Stationery,1,114.55,0.1,84.05,103.09,19.04,Western Cape,Online
+ORD00882,2025-11-11,C0186,P011,Headphones,Electronics,1,909.61,0.1,621.56,818.65,197.09,Gauteng,In-store
+ORD00883,2025-09-10,C0203,P012,Desk Lamp,Furniture,2,494.71,0.0,381.77,989.42,225.88,Gauteng,In-store
+ORD00884,2025-10-19,C0090,P009,Water Bottle,Accessories,2,184.6,0.05,129.73,350.74,91.28,Gauteng,Online
+ORD00885,2025-02-03,C0141,P003,Keyboard,Electronics,1,430.41,0.05,297.51,408.89,111.38,Western Cape,Online
+ORD00886,2025-12-21,C0219,P011,Headphones,Electronics,2,959.14,0.0,645.08,1918.28,628.12,Gauteng,In-store
+ORD00887,2025-08-10,C0023,P007,Notebook Pack,Stationery,1,84.55,0.05,54.75,80.32,25.57,Western Cape,Online
+ORD00888,2025-05-23,C0013,P007,Notebook Pack,Stationery,2,83.53,0.0,53.49,167.06,60.08,Western Cape,In-store
+ORD00889,2025-02-08,C0015,P004,Monitor,Electronics,1,2976.18,0.0,2139.37,2976.18,836.81,Eastern Cape,In-store
+ORD00890,2025-01-13,C0243,P010,Backpack,Accessories,3,685.41,0.15,422.71,1747.8,479.67,Western Cape,In-store
+ORD00891,2025-01-28,C0225,P006,Desk,Furniture,2,3913.0,0.0,2786.02,7826.0,2253.96,Gauteng,In-store
+ORD00892,2025-10-24,C0034,P002,Wireless Mouse,Electronics,1,231.33,0.0,146.8,231.33,84.53,Western Cape,Online
+ORD00893,2025-08-15,C0027,P001,Laptop,Electronics,1,11631.58,0.05,8525.28,11050.0,2524.72,KwaZulu-Natal,In-store
+ORD00894,2025-07-25,C0006,P002,Wireless Mouse,Electronics,2,264.58,0.0,201.77,529.16,125.62,Eastern Cape,In-store
+ORD00895,2025-08-26,C0014,P007,Notebook Pack,Stationery,3,82.82,0.05,66.52,236.04,36.48,Eastern Cape,In-store
+ORD00896,2025-10-28,C0100,P004,Monitor,Electronics,1,3309.21,0.0,2349.8,3309.21,959.41,Free State,Online
+ORD00897,2025-11-23,C0125,P009,Water Bottle,Accessories,1,186.47,0.0,124.94,186.47,61.53,Western Cape,Online
+ORD00898,2025-01-31,C0160,P003,Keyboard,Electronics,1,483.1,0.0,364.1,483.1,119.0,Free State,Online
+ORD00899,2025-03-17,C0075,P008,Printer Paper,Stationery,1,107.69,0.0,59.46,107.69,48.23,Gauteng,Online
+ORD00900,2025-09-17,C0104,P009,Water Bottle,Accessories,3,171.23,0.0,103.44,513.69,203.37,Gauteng,In-store
+ORD00901,2025-04-07,C0172,P011,Headphones,Electronics,2,945.05,0.05,696.46,1795.59,402.67,Free State,In-store
+ORD00902,2025-08-03,C0113,P006,Desk,Furniture,1,4394.34,0.0,2466.95,4394.34,1927.39,Gauteng,Online
+ORD00903,2025-12-21,C0170,P004,Monitor,Electronics,2,3190.14,0.0,2416.38,6380.28,1547.52,Eastern Cape,Online
+ORD00904,2025-07-24,C0059,P003,Keyboard,Electronics,3,414.71,0.0,268.16,1244.13,439.65,Western Cape,In-store
+ORD00905,2025-08-14,C0102,P004,Monitor,Electronics,2,3128.27,0.15,2544.33,5318.06,229.4,Western Cape,In-store
+ORD00906,2025-03-31,C0092,P004,Monitor,Electronics,4,3117.99,0.1,2181.71,11224.76,2497.92,Western Cape,Online
+ORD00907,2025-04-01,C0057,P005,Office Chair,Furniture,4,2879.5,0.0,1878.32,11518.0,4004.72,KwaZulu-Natal,Online
+ORD00908,2025-06-06,C0223,P008,Printer Paper,Stationery,1,112.83,0.1,90.73,101.55,10.82,Gauteng,Online
+ORD00909,2025-03-15,C0220,P003,Keyboard,Electronics,3,441.23,0.0,287.26,1323.69,461.91,Western Cape,Online
+ORD00910,2025-11-12,C0028,P010,Backpack,Accessories,1,680.12,0.0,434.24,680.12,245.88,KwaZulu-Natal,Online
+ORD00911,2025-09-18,C0034,P010,Backpack,Accessories,4,606.47,0.0,410.63,2425.88,783.36,Western Cape,In-store
+ORD00912,2025-11-27,C0248,P009,Water Bottle,Accessories,1,170.76,0.0,126.77,170.76,43.99,Eastern Cape,In-store
+ORD00913,2025-05-18,C0113,P010,Backpack,Accessories,1,658.73,0.15,368.81,559.92,191.11,Western Cape,In-store
+ORD00914,2025-05-01,C0192,P007,Notebook Pack,Stationery,1,83.33,0.0,49.37,83.33,33.96,KwaZulu-Natal,Online
+ORD00915,2025-03-10,C0173,P002,Wireless Mouse,Electronics,1,239.21,0.0,134.22,239.21,104.99,Eastern Cape,In-store
+ORD00916,2025-08-28,C0092,P007,Notebook Pack,Stationery,1,82.51,0.1,53.9,74.26,20.36,Eastern Cape,Online
+ORD00917,2025-05-16,C0041,P011,Headphones,Electronics,1,918.77,0.15,629.8,780.95,151.15,KwaZulu-Natal,Online
+ORD00918,2025-02-20,C0169,P002,Wireless Mouse,Electronics,1,238.01,0.0,143.54,238.01,94.47,KwaZulu-Natal,In-store
+ORD00919,2025-12-16,C0134,P005,Office Chair,Furniture,1,2637.76,0.05,2059.69,2505.87,446.18,Gauteng,In-store
+ORD00920,2025-05-25,C0007,P006,Desk,Furniture,3,4136.67,0.0,2922.92,12410.01,3641.25,Eastern Cape,Online
+ORD00921,2025-07-23,C0240,P004,Monitor,Electronics,1,3186.91,0.1,2196.65,2868.22,671.57,Eastern Cape,In-store
+ORD00922,2025-02-13,C0225,P006,Desk,Furniture,3,4496.98,0.0,2980.49,13490.94,4549.47,Eastern Cape,Online
+ORD00923,2025-07-11,C0182,P003,Keyboard,Electronics,2,481.92,0.0,266.32,963.84,431.2,KwaZulu-Natal,Online
+ORD00924,2025-08-03,C0167,P007,Notebook Pack,Stationery,2,88.79,0.0,61.72,177.58,54.14,Free State,Online
+ORD00925,2025-10-18,C0201,P001,Laptop,Electronics,4,13405.28,0.0,8568.22,53621.12,19348.24,Eastern Cape,Online
+ORD00926,2025-07-20,C0232,P002,Wireless Mouse,Electronics,2,234.35,0.0,164.93,468.7,138.84,KwaZulu-Natal,Online
+ORD00927,2025-03-29,C0014,P002,Wireless Mouse,Electronics,2,263.06,0.0,187.54,526.12,151.04,Western Cape,Online
+ORD00928,2025-02-05,C0030,P007,Notebook Pack,Stationery,1,87.17,0.0,49.59,87.17,37.58,KwaZulu-Natal,Online
+ORD00929,2025-03-29,C0215,P006,Desk,Furniture,3,3969.53,0.0,2301.93,11908.59,5002.8,Eastern Cape,Online
+ORD00930,2025-07-19,C0244,P004,Monitor,Electronics,1,3165.29,0.0,2347.41,3165.29,817.88,Western Cape,In-store
+ORD00931,2025-10-28,C0074,P004,Monitor,Electronics,2,3085.03,0.05,1702.97,5861.56,2455.62,Eastern Cape,Online
+ORD00932,2025-07-24,C0236,P010,Backpack,Accessories,3,692.67,0.0,545.4,2078.01,441.81,Eastern Cape,Online
+ORD00933,2025-02-16,C0153,P005,Office Chair,Furniture,2,2731.36,0.15,2123.67,4643.31,395.97,Eastern Cape,Online
+ORD00934,2025-08-01,C0094,P004,Monitor,Electronics,1,3165.22,0.05,2069.61,3006.96,937.35,Free State,Online
+ORD00935,2025-07-21,C0150,P012,Desk Lamp,Furniture,4,550.83,0.0,343.67,2203.32,828.64,Gauteng,Online
+ORD00936,2025-09-10,C0054,P007,Notebook Pack,Stationery,5,91.74,0.05,52.35,435.76,174.01,Free State,In-store
+ORD00937,2025-07-29,C0237,P008,Printer Paper,Stationery,1,101.99,0.0,56.83,101.99,45.16,Eastern Cape,In-store
+ORD00938,2025-07-24,C0168,P004,Monitor,Electronics,1,3002.72,0.0,2395.05,3002.72,607.67,Eastern Cape,In-store
+ORD00939,2025-08-25,C0242,P002,Wireless Mouse,Electronics,1,258.54,0.05,172.75,245.61,72.86,KwaZulu-Natal,Online
+ORD00940,2025-03-29,C0087,P001,Laptop,Electronics,2,11748.3,0.0,8813.46,23496.6,5869.68,Gauteng,Online
+ORD00941,2025-12-13,C0111,P005,Office Chair,Furniture,1,2673.07,0.0,1495.05,2673.07,1178.02,Eastern Cape,Online
+ORD00942,2025-11-22,C0158,P009,Water Bottle,Accessories,2,191.43,0.1,125.48,344.57,93.61,Eastern Cape,Online
+ORD00943,2025-11-03,C0123,P001,Laptop,Electronics,1,11903.48,0.0,7349.43,11903.48,4554.05,Western Cape,Online
+ORD00944,2025-01-09,C0033,P007,Notebook Pack,Stationery,1,89.36,0.0,65.55,89.36,23.81,Western Cape,Online
+ORD00945,2025-12-07,C0166,P003,Keyboard,Electronics,2,450.9,0.0,347.29,901.8,207.22,Free State,Online
+ORD00946,2025-11-16,C0055,P004,Monitor,Electronics,4,3163.07,0.0,1938.17,12652.28,4899.6,KwaZulu-Natal,In-store
+ORD00947,2025-03-30,C0034,P001,Laptop,Electronics,1,12278.37,0.0,8274.02,12278.37,4004.35,KwaZulu-Natal,In-store
+ORD00948,2025-01-23,C0053,P002,Wireless Mouse,Electronics,4,260.7,0.0,178.55,1042.8,328.6,Free State,Online
+ORD00949,2025-05-09,C0069,P002,Wireless Mouse,Electronics,2,257.85,0.2,189.01,412.56,34.54,KwaZulu-Natal,Online
+ORD00950,2025-11-22,C0230,P012,Desk Lamp,Furniture,1,518.51,0.15,332.09,440.73,108.64,Eastern Cape,Online
+ORD00951,2025-09-15,C0064,P010,Backpack,Accessories,2,600.21,0.0,453.11,1200.42,294.2,KwaZulu-Natal,Online
+ORD00952,2025-08-08,C0078,P004,Monitor,Electronics,2,3135.76,0.0,1975.8,6271.52,2319.92,Eastern Cape,Online
+ORD00953,2025-11-25,C0169,P001,Laptop,Electronics,1,13477.1,0.1,9027.04,12129.39,3102.35,Western Cape,In-store
+ORD00954,2025-06-12,C0148,P011,Headphones,Electronics,3,994.35,0.0,658.28,2983.05,1008.21,Gauteng,Online
+ORD00955,2025-06-19,C0128,P006,Desk,Furniture,1,4473.26,0.0,3263.47,4473.26,1209.79,Western Cape,In-store
+ORD00956,2025-09-24,C0099,P006,Desk,Furniture,1,3907.42,0.05,2667.77,3712.05,1044.28,Gauteng,Online
+ORD00957,2025-04-15,C0121,P003,Keyboard,Electronics,1,473.85,0.05,379.83,450.16,70.33,Free State,Online
+ORD00958,2025-08-07,C0128,P012,Desk Lamp,Furniture,2,494.84,0.0,328.81,989.68,332.06,KwaZulu-Natal,In-store
+ORD00959,2025-10-23,C0185,P008,Printer Paper,Stationery,5,116.38,0.0,79.13,581.9,186.25,Eastern Cape,In-store
+ORD00960,2025-03-27,C0247,P008,Printer Paper,Stationery,1,114.13,0.0,86.2,114.13,27.93,Gauteng,In-store
+ORD00961,2025-08-07,C0090,P002,Wireless Mouse,Electronics,3,253.81,0.15,150.07,647.22,197.01,KwaZulu-Natal,In-store
+ORD00962,2025-08-26,C0070,P005,Office Chair,Furniture,2,2847.5,0.0,1621.43,5695.0,2452.14,Eastern Cape,Online
+ORD00963,2025-03-21,C0208,P004,Monitor,Electronics,1,3317.95,0.15,2160.15,2820.26,660.11,Eastern Cape,In-store
+ORD00964,2025-07-11,C0020,P007,Notebook Pack,Stationery,2,86.2,0.05,56.92,163.78,49.94,Gauteng,In-store
+ORD00965,2025-10-17,C0179,P003,Keyboard,Electronics,1,432.38,0.0,344.41,432.38,87.97,Free State,In-store
+ORD00966,2025-11-22,C0127,P012,Desk Lamp,Furniture,1,510.46,0.0,339.2,510.46,171.26,Western Cape,In-store
+ORD00967,2025-01-18,C0134,P006,Desk,Furniture,2,4332.7,0.05,3137.91,8232.13,1956.31,Free State,In-store
+ORD00968,2025-12-15,C0007,P003,Keyboard,Electronics,1,482.53,0.05,375.03,458.4,83.37,Gauteng,Online
+ORD00969,2025-11-26,C0097,P012,Desk Lamp,Furniture,4,527.17,0.0,418.19,2108.68,435.92,Eastern Cape,Online
+ORD00970,2025-08-07,C0158,P005,Office Chair,Furniture,2,2814.87,0.0,2222.05,5629.74,1185.64,Eastern Cape,Online
+ORD00971,2025-02-25,C0108,P011,Headphones,Electronics,2,997.76,0.1,621.24,1795.97,553.49,Eastern Cape,In-store
+ORD00972,2025-01-04,C0214,P003,Keyboard,Electronics,3,419.03,0.0,309.25,1257.09,329.34,KwaZulu-Natal,In-store
+ORD00973,2025-03-29,C0057,P003,Keyboard,Electronics,1,428.26,0.1,256.59,385.43,128.84,Eastern Cape,Online
+ORD00974,2025-04-06,C0210,P004,Monitor,Electronics,1,3332.69,0.0,2066.35,3332.69,1266.34,Eastern Cape,Online
+ORD00975,2025-11-22,C0016,P003,Keyboard,Electronics,1,422.98,0.0,239.98,422.98,183.0,Free State,Online
+ORD00976,2025-09-02,C0004,P008,Printer Paper,Stationery,2,102.27,0.0,77.01,204.54,50.52,Free State,Online
+ORD00977,2025-02-19,C0137,P004,Monitor,Electronics,2,3252.73,0.0,2655.73,6505.46,1194.0,Eastern Cape,In-store
+ORD00978,2025-06-22,C0123,P010,Backpack,Accessories,1,690.58,0.0,566.17,690.58,124.41,KwaZulu-Natal,In-store
+ORD00979,2025-07-13,C0234,P010,Backpack,Accessories,1,632.35,0.0,364.9,632.35,267.45,Eastern Cape,Online
+ORD00980,2025-01-14,C0128,P010,Backpack,Accessories,1,696.91,0.0,524.7,696.91,172.21,KwaZulu-Natal,In-store
+ORD00981,2025-11-13,C0165,P011,Headphones,Electronics,2,936.8,0.0,562.78,1873.6,748.04,Gauteng,In-store
+ORD00982,2025-01-24,C0042,P012,Desk Lamp,Furniture,1,528.88,0.0,348.03,528.88,180.85,KwaZulu-Natal,In-store
+ORD00983,2025-09-01,C0100,P011,Headphones,Electronics,3,985.61,0.15,620.29,2513.31,652.44,Western Cape,Online
+ORD00984,2025-03-07,C0240,P008,Printer Paper,Stationery,3,113.05,0.0,78.93,339.15,102.36,Western Cape,In-store
+ORD00985,2025-03-01,C0046,P008,Printer Paper,Stationery,2,104.92,0.0,79.04,209.84,51.76,Gauteng,In-store
+ORD00986,2025-01-15,C0132,P003,Keyboard,Electronics,4,441.61,0.0,276.31,1766.44,661.2,Eastern Cape,Online
+ORD00987,2025-12-07,C0171,P003,Keyboard,Electronics,4,449.42,0.05,343.71,1707.8,332.96,Western Cape,Online
+ORD00988,2025-11-26,C0224,P006,Desk,Furniture,1,4358.59,0.1,2846.36,3922.73,1076.37,Western Cape,Online
+ORD00989,2025-05-13,C0097,P002,Wireless Mouse,Electronics,1,243.61,0.0,172.94,243.61,70.67,Gauteng,In-store
+ORD00990,2025-03-07,C0098,P006,Desk,Furniture,4,3865.13,0.05,2190.4,14687.49,5925.89,Eastern Cape,In-store
+ORD00991,2025-06-13,C0114,P006,Desk,Furniture,3,3948.88,0.15,2879.56,10069.64,1430.96,Gauteng,In-store
+ORD00992,2025-01-05,C0113,P009,Water Bottle,Accessories,3,189.11,0.0,119.17,567.33,209.82,Eastern Cape,In-store
+ORD00993,2025-03-17,C0018,P010,Backpack,Accessories,1,686.31,0.1,530.86,617.68,86.82,Free State,In-store
+ORD00994,2025-06-08,C0245,P009,Water Bottle,Accessories,5,194.31,0.0,143.94,971.55,251.85,Western Cape,In-store
+ORD00995,2025-05-30,C0108,P012,Desk Lamp,Furniture,5,545.81,0.0,322.7,2729.05,1115.55,Western Cape,Online
+ORD00996,2025-04-02,C0082,P008,Printer Paper,Stationery,2,115.54,0.0,92.01,231.08,47.06,Gauteng,In-store
+ORD00997,2025-06-22,C0145,P007,Notebook Pack,Stationery,2,88.5,0.2,58.02,141.6,25.56,KwaZulu-Natal,Online
+ORD00998,2025-12-25,C0028,P009,Water Bottle,Accessories,1,187.27,0.0,132.34,187.27,54.93,KwaZulu-Natal,In-store
+ORD00999,2025-12-02,C0108,P003,Keyboard,Electronics,2,448.74,0.0,355.51,897.48,186.46,Western Cape,Online
+ORD01000,2025-11-30,C0076,P001,Laptop,Electronics,1,11703.9,0.15,8919.36,9948.31,1028.95,Eastern Cape,In-store
+ORD01001,2025-12-14,C0027,P003,Keyboard,Electronics,4,484.14,0.0,289.76,1936.56,777.52,Gauteng,In-store
+ORD01002,2025-10-31,C0124,P007,Notebook Pack,Stationery,5,83.69,0.05,46.8,397.53,163.53,Eastern Cape,In-store
+ORD01003,2025-06-04,C0046,P012,Desk Lamp,Furniture,2,540.4,0.0,410.42,1080.8,259.96,Eastern Cape,In-store
+ORD01004,2025-05-21,C0251,P011,Headphones,Electronics,2,892.24,0.0,510.64,1784.48,763.2,Free State,Online
+ORD01005,2025-01-12,C0093,P010,Backpack,Accessories,2,626.47,0.05,470.63,1190.29,249.03,Eastern Cape,In-store
+ORD01006,2025-11-27,C0095,P012,Desk Lamp,Furniture,1,486.67,0.05,276.01,462.34,186.33,Eastern Cape,Online
+ORD01007,2025-07-21,C0064,P009,Water Bottle,Accessories,3,180.87,0.1,102.6,488.35,180.55,Western Cape,Online
+ORD01008,2025-04-03,C0021,P010,Backpack,Accessories,2,644.51,0.0,409.17,1289.02,470.68,Western Cape,Online
+ORD01009,2025-12-01,C0064,P003,Keyboard,Electronics,1,468.22,0.0,268.22,468.22,200.0,Free State,In-store
+ORD01010,2025-07-06,C0024,P009,Water Bottle,Accessories,1,184.55,0.2,113.88,147.64,33.76,Free State,In-store
+ORD01011,2025-12-04,C0181,P009,Water Bottle,Accessories,1,185.62,0.05,128.29,176.34,48.05,Free State,Online
+ORD01012,2025-12-19,C0111,P002,Wireless Mouse,Electronics,2,231.47,0.0,136.16,462.94,190.62,Western Cape,Online
+ORD01013,2025-10-30,C0134,P006,Desk,Furniture,1,4147.59,0.1,2896.92,3732.83,835.91,Eastern Cape,Online
+ORD01014,2025-07-24,C0105,P008,Printer Paper,Stationery,1,108.69,0.0,80.16,108.69,28.53,Gauteng,In-store
+ORD01015,2025-11-21,C0084,P012,Desk Lamp,Furniture,2,525.3,0.1,380.79,945.54,183.96,Eastern Cape,Online
+ORD01016,2025-06-11,C0057,P007,Notebook Pack,Stationery,1,81.57,0.2,50.81,65.26,14.45,Free State,In-store
+ORD01017,2025-02-03,C0116,P006,Desk,Furniture,2,4088.12,0.0,2550.08,8176.24,3076.08,KwaZulu-Natal,Online
+ORD01018,2025-02-20,C0064,P007,Notebook Pack,Stationery,5,91.14,0.0,69.39,455.7,108.75,Western Cape,In-store
+ORD01019,2025-10-29,C0139,P008,Printer Paper,Stationery,1,111.27,0.0,69.67,111.27,41.6,Free State,Online
+ORD01020,2025-01-25,C0207,P003,Keyboard,Electronics,1,427.01,0.1,327.79,384.31,56.52,Eastern Cape,Online
+ORD01021,2025-05-13,C0137,P001,Laptop,Electronics,2,12815.13,0.1,7541.97,23067.23,7983.29,Gauteng,In-store
+ORD01022,2025-12-29,C0182,P004,Monitor,Electronics,2,3178.39,0.0,2124.81,6356.78,2107.16,Eastern Cape,In-store
+ORD01023,2025-05-22,C0045,P007,Notebook Pack,Stationery,2,90.76,0.1,55.52,163.37,52.33,KwaZulu-Natal,In-store
+ORD01024,2025-06-10,C0030,P002,Wireless Mouse,Electronics,2,239.6,0.0,137.84,479.2,203.52,Gauteng,In-store
+ORD01025,2025-10-11,C0070,P008,Printer Paper,Stationery,3,117.89,0.0,86.39,353.67,94.5,Eastern Cape,In-store
+ORD01026,2025-09-21,C0098,P011,Headphones,Electronics,5,980.08,0.15,646.34,4165.34,933.64,Gauteng,In-store
+ORD01027,2025-12-26,C0022,P009,Water Bottle,Accessories,3,186.88,0.0,150.76,560.64,108.36,Free State,In-store
+ORD01028,2025-03-28,C0188,P011,Headphones,Electronics,4,1011.38,0.1,604.0,3640.97,1224.97,Western Cape,In-store
+ORD01029,2025-01-27,C0128,P007,Notebook Pack,Stationery,2,91.39,0.0,58.6,182.78,65.58,Free State,Online
+ORD01030,2025-05-29,C0202,P005,Office Chair,Furniture,2,2577.0,0.0,1856.52,5154.0,1440.96,Western Cape,In-store
+ORD01031,2025-11-26,C0250,P009,Water Bottle,Accessories,3,178.94,0.0,128.26,536.82,152.04,Gauteng,In-store
+ORD01032,2025-01-04,C0096,P010,Backpack,Accessories,2,609.15,0.0,392.55,1218.3,433.2,Eastern Cape,In-store
+ORD01033,2025-01-05,C0211,P002,Wireless Mouse,Electronics,1,251.16,0.0,199.07,251.16,52.09,Gauteng,In-store
+ORD01034,2025-01-04,C0187,P003,Keyboard,Electronics,3,447.89,0.0,291.6,1343.67,468.87,Eastern Cape,Online
+ORD01035,2025-10-02,C0182,P005,Office Chair,Furniture,1,2952.03,0.0,1752.61,2952.03,1199.42,Eastern Cape,Online
+ORD01036,2025-07-03,C0170,P012,Desk Lamp,Furniture,1,481.75,0.0,316.28,481.75,165.47,Gauteng,Online
+ORD01037,2025-12-08,C0251,P004,Monitor,Electronics,4,3447.26,0.2,2006.56,11031.23,3004.99,Free State,In-store
+ORD01038,2025-12-16,C0200,P012,Desk Lamp,Furniture,1,543.32,0.1,357.49,488.99,131.5,Western Cape,Online
+ORD01039,2025-02-25,C0027,P001,Laptop,Electronics,1,11527.3,0.0,8470.24,11527.3,3057.06,KwaZulu-Natal,In-store
+ORD01040,2025-11-02,C0220,P012,Desk Lamp,Furniture,1,501.88,0.0,287.23,501.88,214.65,Western Cape,Online
+ORD01041,2025-09-19,C0127,P003,Keyboard,Electronics,1,476.22,0.1,389.76,428.6,38.84,Eastern Cape,Online
+ORD01042,2025-08-31,C0097,P012,Desk Lamp,Furniture,3,539.17,0.0,385.5,1617.51,461.01,Free State,Online
+ORD01043,2025-04-28,C0219,P002,Wireless Mouse,Electronics,1,269.62,0.0,215.93,269.62,53.69,Gauteng,Online
+ORD01044,2025-02-16,C0114,P001,Laptop,Electronics,1,12900.32,0.0,10509.03,12900.32,2391.29,KwaZulu-Natal,In-store
+ORD01045,2025-09-03,C0144,P001,Laptop,Electronics,2,12108.58,0.05,7539.97,23006.3,7926.36,KwaZulu-Natal,In-store
+ORD01046,2025-05-07,C0165,P006,Desk,Furniture,4,3864.36,0.0,2814.48,15457.44,4199.52,Western Cape,In-store
+ORD01047,2025-08-30,C0187,P005,Office Chair,Furniture,4,2658.81,0.0,2143.13,10635.24,2062.72,KwaZulu-Natal,In-store
+ORD01048,2025-02-27,C0185,P002,Wireless Mouse,Electronics,2,260.82,0.05,152.63,495.56,190.3,KwaZulu-Natal,In-store
+ORD01049,2025-05-02,C0062,P011,Headphones,Electronics,1,887.26,0.05,513.47,842.9,329.43,Gauteng,Online
+ORD01050,2025-04-09,C0155,P012,Desk Lamp,Furniture,1,556.76,0.0,399.27,556.76,157.49,Eastern Cape,Online
+ORD01051,2025-10-01,C0178,P012,Desk Lamp,Furniture,1,513.2,0.0,380.86,513.2,132.34,KwaZulu-Natal,In-store
+ORD01052,2025-11-19,C0258,P012,Desk Lamp,Furniture,1,518.57,0.0,358.55,518.57,160.02,Gauteng,Online
+ORD01053,2025-11-03,C0098,P005,Office Chair,Furniture,2,2596.36,0.0,1824.9,5192.72,1542.92,Eastern Cape,In-store
+ORD01054,2025-12-17,C0197,P009,Water Bottle,Accessories,3,170.37,0.2,128.24,408.89,24.17,Free State,In-store
+ORD01055,2025-07-25,C0005,P010,Backpack,Accessories,1,614.64,0.0,374.2,614.64,240.44,Free State,In-store
+ORD01056,2025-09-15,C0138,P012,Desk Lamp,Furniture,2,549.33,0.0,346.09,1098.66,406.48,Free State,Online
+ORD01057,2025-03-29,C0143,P004,Monitor,Electronics,1,2964.01,0.0,1748.76,2964.01,1215.25,Western Cape,In-store
+ORD01058,2025-01-27,C0178,P011,Headphones,Electronics,5,905.92,0.2,526.67,3623.68,990.33,Free State,In-store
+ORD01059,2025-06-16,C0151,P002,Wireless Mouse,Electronics,4,240.56,0.15,140.99,817.9,253.94,KwaZulu-Natal,Online
+ORD01060,2025-11-17,C0009,P001,Laptop,Electronics,3,13430.45,0.0,8027.63,40291.35,16208.46,Free State,Online
+ORD01061,2025-12-19,C0106,P007,Notebook Pack,Stationery,4,86.72,0.0,61.85,346.88,99.48,Eastern Cape,Online
+ORD01062,2025-06-16,C0229,P005,Office Chair,Furniture,1,2960.48,0.05,1944.37,2812.46,868.09,Western Cape,In-store
+ORD01063,2025-07-08,C0091,P003,Keyboard,Electronics,4,427.07,0.0,256.22,1708.28,683.4,Western Cape,In-store
+ORD01064,2025-04-03,C0097,P011,Headphones,Electronics,1,1008.56,0.0,777.32,1008.56,231.24,Gauteng,Online
+ORD01065,2025-02-06,C0071,P007,Notebook Pack,Stationery,1,91.4,0.15,52.74,77.69,24.95,Gauteng,Online
+ORD01066,2025-07-13,C0023,P007,Notebook Pack,Stationery,1,88.58,0.1,64.13,79.72,15.59,Western Cape,Online
+ORD01067,2025-02-12,C0055,P005,Office Chair,Furniture,1,2582.05,0.05,2093.83,2452.95,359.12,Free State,In-store
+ORD01068,2025-12-29,C0084,P002,Wireless Mouse,Electronics,1,252.51,0.0,169.17,252.51,83.34,KwaZulu-Natal,In-store
+ORD01069,2025-09-03,C0011,P003,Keyboard,Electronics,1,433.26,0.0,301.88,433.26,131.38,Gauteng,Online
+ORD01070,2025-10-06,C0115,P005,Office Chair,Furniture,1,2762.05,0.15,1520.03,2347.74,827.71,Gauteng,Online
+ORD01071,2025-08-07,C0197,P007,Notebook Pack,Stationery,1,81.27,0.05,63.99,77.21,13.22,Gauteng,In-store
+ORD01072,2025-03-28,C0171,P002,Wireless Mouse,Electronics,1,241.27,0.2,137.67,193.02,55.35,Gauteng,In-store
+ORD01073,2025-02-13,C0218,P001,Laptop,Electronics,2,12560.96,0.0,8942.09,25121.92,7237.74,Western Cape,In-store
+ORD01074,2025-11-16,C0136,P005,Office Chair,Furniture,1,2986.47,0.0,2176.14,2986.47,810.33,Gauteng,Online
+ORD01075,2025-03-18,C0245,P011,Headphones,Electronics,1,941.9,0.0,720.69,941.9,221.21,Gauteng,Online
+ORD01076,2025-10-23,C0094,P007,Notebook Pack,Stationery,4,79.43,0.0,65.02,317.72,57.64,Eastern Cape,In-store
+ORD01077,2025-06-13,C0171,P008,Printer Paper,Stationery,1,108.49,0.05,82.91,103.07,20.16,Western Cape,Online
+ORD01078,2025-07-16,C0118,P007,Notebook Pack,Stationery,2,84.9,0.0,58.99,169.8,51.82,Eastern Cape,Online
+ORD01079,2025-10-25,C0045,P012,Desk Lamp,Furniture,1,536.1,0.05,403.17,509.3,106.13,Western Cape,In-store
+ORD01080,2025-01-02,C0057,P004,Monitor,Electronics,5,3229.89,0.0,2611.55,16149.45,3091.7,Gauteng,In-store
+ORD01081,2025-07-04,C0216,P003,Keyboard,Electronics,1,475.44,0.0,386.24,475.44,89.2,Western Cape,Online
+ORD01082,2025-04-25,C0014,P001,Laptop,Electronics,3,12891.56,0.0,7588.37,38674.68,15909.57,Eastern Cape,In-store
+ORD01083,2025-01-28,C0081,P012,Desk Lamp,Furniture,1,518.07,0.05,368.02,492.17,124.15,Gauteng,Online
+ORD01084,2025-07-07,C0077,P003,Keyboard,Electronics,1,454.98,0.0,350.2,454.98,104.78,Western Cape,In-store
+ORD01085,2025-03-13,C0228,P012,Desk Lamp,Furniture,2,517.52,0.15,385.6,879.78,108.58,Gauteng,In-store
+ORD01086,2025-02-26,C0083,P003,Keyboard,Electronics,1,457.5,0.05,273.07,434.62,161.55,Gauteng,In-store
+ORD01087,2025-08-05,C0257,P011,Headphones,Electronics,4,982.13,0.0,608.6,3928.52,1494.12,KwaZulu-Natal,Online
+ORD01088,2025-08-05,C0109,P003,Keyboard,Electronics,1,441.18,0.0,355.94,441.18,85.24,Eastern Cape,Online
+ORD01089,2025-04-23,C0240,P007,Notebook Pack,Stationery,1,85.81,0.1,66.7,77.23,10.53,Eastern Cape,In-store
+ORD01090,2025-12-01,C0218,P011,Headphones,Electronics,1,882.31,0.0,573.77,882.31,308.54,Western Cape,In-store
+ORD01091,2025-02-25,C0145,P002,Wireless Mouse,Electronics,1,263.86,0.05,147.12,250.67,103.55,Western Cape,Online
+ORD01092,2025-02-03,C0017,P004,Monitor,Electronics,2,3102.27,0.1,2168.35,5584.09,1247.39,Western Cape,In-store
+ORD01093,2025-02-13,C0162,P010,Backpack,Accessories,2,680.18,0.05,382.49,1292.34,527.36,Gauteng,In-store
+ORD01094,2025-01-05,C0201,P006,Desk,Furniture,3,4200.15,0.2,2666.71,10080.36,2080.23,KwaZulu-Natal,Online
+ORD01095,2025-12-26,C0077,P011,Headphones,Electronics,1,986.7,0.0,569.59,986.7,417.11,Gauteng,In-store
+ORD01096,2025-09-02,C0041,P010,Backpack,Accessories,3,614.77,0.0,451.39,1844.31,490.14,Gauteng,Online
+ORD01097,2025-04-21,C0175,P011,Headphones,Electronics,2,898.48,0.1,727.94,1617.26,161.38,Eastern Cape,Online
+ORD01098,2025-06-23,C0199,P005,Office Chair,Furniture,1,2769.04,0.15,2188.88,2353.68,164.8,Western Cape,Online
+ORD01099,2025-11-09,C0008,P010,Backpack,Accessories,1,663.29,0.0,453.91,663.29,209.38,Western Cape,In-store
+ORD01100,2025-10-08,C0035,P002,Wireless Mouse,Electronics,2,236.79,0.0,149.13,473.58,175.32,KwaZulu-Natal,In-store
+ORD01101,2025-06-30,C0132,P002,Wireless Mouse,Electronics,1,248.43,0.1,202.78,223.59,20.81,Eastern Cape,Online
+ORD01102,2025-03-05,C0067,P010,Backpack,Accessories,2,627.81,0.0,414.63,1255.62,426.36,Eastern Cape,In-store
+ORD01103,2025-09-20,C0135,P010,Backpack,Accessories,4,668.95,0.0,459.3,2675.8,838.6,Gauteng,Online
+ORD01104,2025-05-06,C0082,P012,Desk Lamp,Furniture,3,549.37,0.0,345.27,1648.11,612.3,Free State,In-store
+ORD01105,2025-02-07,C0239,P004,Monitor,Electronics,1,2991.87,0.0,2021.87,2991.87,970.0,Gauteng,Online
+ORD01106,2025-04-03,C0206,P012,Desk Lamp,Furniture,1,511.43,0.2,341.09,409.14,68.05,KwaZulu-Natal,Online
+ORD01107,2025-06-12,C0143,P006,Desk,Furniture,5,4335.94,0.0,2942.28,21679.7,6968.3,Eastern Cape,Online
+ORD01108,2025-10-07,C0195,P003,Keyboard,Electronics,4,429.37,0.0,302.03,1717.48,509.36,Gauteng,In-store
+ORD01109,2025-08-09,C0217,P008,Printer Paper,Stationery,1,101.6,0.0,76.69,101.6,24.91,KwaZulu-Natal,In-store
+ORD01110,2025-11-22,C0232,P003,Keyboard,Electronics,1,443.16,0.0,279.43,443.16,163.73,Eastern Cape,Online
+ORD01111,2025-12-09,C0153,P005,Office Chair,Furniture,1,2976.94,0.0,1981.76,2976.94,995.18,Western Cape,Online
+ORD01112,2025-06-28,C0224,P007,Notebook Pack,Stationery,2,88.86,0.0,72.04,177.72,33.64,KwaZulu-Natal,In-store
+ORD01113,2025-01-06,C0075,P009,Water Bottle,Accessories,3,167.84,0.05,122.58,478.34,110.6,KwaZulu-Natal,In-store
+ORD01114,2025-01-08,C0209,P003,Keyboard,Electronics,4,449.96,0.15,285.92,1529.86,386.18,KwaZulu-Natal,Online
+ORD01115,2025-08-19,C0097,P003,Keyboard,Electronics,2,455.64,0.05,255.09,865.72,355.54,Eastern Cape,Online
+ORD01116,2025-11-04,C0008,P007,Notebook Pack,Stationery,1,80.8,0.0,59.27,80.8,21.53,KwaZulu-Natal,In-store
+ORD01117,2025-01-09,C0234,P005,Office Chair,Furniture,4,2964.76,0.0,2190.41,11859.04,3097.4,Eastern Cape,In-store
+ORD01118,2025-06-30,C0091,P006,Desk,Furniture,3,4518.58,0.0,2894.93,13555.74,4870.95,Eastern Cape,In-store
+ORD01119,2025-07-11,C0224,P003,Keyboard,Electronics,2,445.38,0.0,279.23,890.76,332.3,KwaZulu-Natal,Online
+ORD01120,2025-02-14,C0052,P002,Wireless Mouse,Electronics,1,267.3,0.0,154.5,267.3,112.8,Eastern Cape,Online
+ORD01121,2025-12-08,C0059,P005,Office Chair,Furniture,3,2924.04,0.0,2043.7,8772.12,2641.02,Western Cape,In-store
+ORD01122,2025-03-05,C0203,P006,Desk,Furniture,5,4141.49,0.15,3195.21,17601.33,1625.28,Gauteng,In-store
+ORD01123,2025-04-25,C0213,P009,Water Bottle,Accessories,1,173.22,0.15,134.49,147.24,12.75,Western Cape,Online
+ORD01124,2025-08-01,C0163,P001,Laptop,Electronics,1,12248.81,0.0,9437.84,12248.81,2810.97,KwaZulu-Natal,Online
+ORD01125,2025-10-20,C0027,P007,Notebook Pack,Stationery,1,80.82,0.2,58.51,64.66,6.15,Free State,In-store
+ORD01126,2025-03-07,C0082,P011,Headphones,Electronics,1,935.27,0.1,594.73,841.74,247.01,Eastern Cape,Online
+ORD01127,2025-02-20,C0134,P012,Desk Lamp,Furniture,3,530.94,0.0,404.45,1592.82,379.47,Free State,Online
+ORD01128,2025-06-15,C0079,P004,Monitor,Electronics,1,2949.91,0.0,2235.76,2949.91,714.15,Gauteng,Online
+ORD01129,2025-10-20,C0184,P007,Notebook Pack,Stationery,1,91.57,0.1,66.05,82.41,16.36,Western Cape,Online
+ORD01130,2025-12-01,C0194,P004,Monitor,Electronics,1,3069.57,0.0,2334.74,3069.57,734.83,KwaZulu-Natal,Online
+ORD01131,2025-05-21,C0053,P002,Wireless Mouse,Electronics,4,255.54,0.05,180.52,971.05,248.97,Gauteng,In-store
+ORD01132,2025-11-02,C0254,P002,Wireless Mouse,Electronics,1,265.78,0.0,152.84,265.78,112.94,KwaZulu-Natal,Online
+ORD01133,2025-07-20,C0040,P002,Wireless Mouse,Electronics,2,232.94,0.0,188.45,465.88,88.98,Western Cape,In-store
+ORD01134,2025-07-12,C0092,P006,Desk,Furniture,2,3972.26,0.0,2505.16,7944.52,2934.2,Free State,Online
+ORD01135,2025-03-02,C0082,P006,Desk,Furniture,5,4276.61,0.0,2983.15,21383.05,6467.3,Free State,In-store
+ORD01136,2025-03-04,C0111,P004,Monitor,Electronics,2,3209.21,0.0,2424.43,6418.42,1569.56,KwaZulu-Natal,Online
+ORD01137,2025-04-22,C0138,P001,Laptop,Electronics,1,12955.49,0.0,10413.09,12955.49,2542.4,KwaZulu-Natal,In-store
+ORD01138,2025-04-13,C0254,P002,Wireless Mouse,Electronics,1,241.77,0.05,181.62,229.68,48.06,Eastern Cape,In-store
+ORD01139,2025-04-09,C0202,P005,Office Chair,Furniture,1,2973.52,0.05,1861.1,2824.84,963.74,Gauteng,In-store
+ORD01140,2025-03-26,C0140,P004,Monitor,Electronics,4,3396.02,0.0,2256.35,13584.08,4558.68,KwaZulu-Natal,Online
+ORD01141,2025-11-07,C0033,P007,Notebook Pack,Stationery,1,83.29,0.05,60.04,79.13,19.09,Eastern Cape,Online
+ORD01142,2025-01-18,C0181,P009,Water Bottle,Accessories,1,182.99,0.0,143.99,182.99,39.0,Eastern Cape,Online
+ORD01143,2025-02-28,C0111,P003,Keyboard,Electronics,3,427.39,0.0,263.37,1282.17,492.06,KwaZulu-Natal,In-store
+ORD01144,2025-03-16,C0239,P006,Desk,Furniture,1,3871.33,0.0,2472.99,3871.33,1398.34,Free State,In-store
+ORD01145,2025-04-30,C0143,P009,Water Bottle,Accessories,1,171.71,0.0,104.52,171.71,67.19,Free State,Online
+ORD01146,2025-10-21,C0101,P011,Headphones,Electronics,1,922.3,0.1,586.98,830.07,243.09,Gauteng,In-store
+ORD01147,2025-09-13,C0168,P001,Laptop,Electronics,5,11748.19,0.0,7004.36,58740.95,23719.15,Free State,In-store
+ORD01148,2025-05-02,C0003,P010,Backpack,Accessories,1,679.46,0.0,479.33,679.46,200.13,Eastern Cape,In-store
+ORD01149,2025-03-09,C0009,P007,Notebook Pack,Stationery,1,85.37,0.0,54.73,85.37,30.64,Gauteng,In-store
+ORD01150,2025-02-18,C0161,P007,Notebook Pack,Stationery,2,88.45,0.0,58.21,176.9,60.48,Eastern Cape,Online
+ORD01151,2025-07-21,C0063,P005,Office Chair,Furniture,2,2956.21,0.0,2397.87,5912.42,1116.68,KwaZulu-Natal,Online
+ORD01152,2025-01-15,C0224,P004,Monitor,Electronics,1,2997.83,0.0,1910.13,2997.83,1087.7,Western Cape,Online
+ORD01153,2025-02-15,C0003,P004,Monitor,Electronics,2,3361.87,0.1,2336.97,6051.37,1377.43,Gauteng,In-store
+ORD01154,2025-01-23,C0195,P002,Wireless Mouse,Electronics,1,240.55,0.0,176.98,240.55,63.57,KwaZulu-Natal,Online
+ORD01155,2025-03-12,C0212,P010,Backpack,Accessories,2,687.64,0.0,518.01,1375.28,339.26,Eastern Cape,Online
+ORD01156,2025-09-25,C0248,P009,Water Bottle,Accessories,1,179.71,0.0,112.45,179.71,67.26,Western Cape,Online
+ORD01157,2025-05-16,C0106,P005,Office Chair,Furniture,2,2950.32,0.0,1815.75,5900.64,2269.14,Gauteng,Online
+ORD01158,2025-09-11,C0250,P001,Laptop,Electronics,1,12436.3,0.05,8132.92,11814.48,3681.56,Gauteng,In-store
+ORD01159,2025-04-17,C0233,P010,Backpack,Accessories,3,630.59,0.0,507.61,1891.77,368.94,Western Cape,Online
+ORD01160,2025-03-08,C0104,P004,Monitor,Electronics,4,3175.65,0.0,2278.62,12702.6,3588.12,Eastern Cape,Online
+ORD01161,2025-02-05,C0053,P005,Office Chair,Furniture,1,3002.27,0.05,2119.17,2852.16,732.99,Western Cape,In-store
+ORD01162,2025-02-24,C0244,P012,Desk Lamp,Furniture,1,516.74,0.0,321.42,516.74,195.32,Free State,In-store
+ORD01163,2025-06-30,C0204,P005,Office Chair,Furniture,1,2734.78,0.05,1660.72,2598.04,937.32,Free State,In-store
+ORD01164,2025-09-18,C0217,P006,Desk,Furniture,1,3929.73,0.0,2849.56,3929.73,1080.17,Western Cape,In-store
+ORD01165,2025-04-07,C0056,P007,Notebook Pack,Stationery,1,86.46,0.0,59.66,86.46,26.8,Gauteng,Online
+ORD01166,2025-02-26,C0052,P004,Monitor,Electronics,1,3238.52,0.15,1989.96,2752.74,762.78,KwaZulu-Natal,Online
+ORD01167,2025-11-14,C0138,P012,Desk Lamp,Furniture,2,486.83,0.0,364.23,973.66,245.2,Eastern Cape,Online
+ORD01168,2025-03-29,C0049,P004,Monitor,Electronics,1,3249.31,0.0,2430.97,3249.31,818.34,Western Cape,In-store
+ORD01169,2025-06-06,C0234,P012,Desk Lamp,Furniture,1,484.18,0.0,290.79,484.18,193.39,Western Cape,Online
+ORD01170,2025-12-08,C0088,P008,Printer Paper,Stationery,1,118.35,0.0,93.25,118.35,25.1,Gauteng,In-store
+ORD01171,2025-08-31,C0009,P010,Backpack,Accessories,1,647.15,0.15,363.83,550.08,186.25,Free State,In-store
+ORD01172,2025-04-27,C0172,P009,Water Bottle,Accessories,2,187.93,0.1,108.44,338.27,121.39,Eastern Cape,In-store
+ORD01173,2025-06-29,C0181,P009,Water Bottle,Accessories,1,176.09,0.0,97.49,176.09,78.6,KwaZulu-Natal,In-store
+ORD01174,2025-09-23,C0011,P011,Headphones,Electronics,3,964.55,0.15,559.87,2459.6,779.99,Western Cape,In-store
+ORD01175,2025-04-23,C0221,P011,Headphones,Electronics,5,878.7,0.0,620.32,4393.5,1291.9,KwaZulu-Natal,Online
+ORD01176,2025-02-15,C0231,P004,Monitor,Electronics,4,2999.26,0.0,1871.42,11997.04,4511.36,Free State,Online
+ORD01177,2025-05-16,C0142,P011,Headphones,Electronics,1,963.55,0.0,775.87,963.55,187.68,KwaZulu-Natal,Online
+ORD01178,2025-01-22,C0233,P010,Backpack,Accessories,2,661.69,0.0,441.37,1323.38,440.64,Free State,In-store
+ORD01179,2025-05-28,C0077,P002,Wireless Mouse,Electronics,5,257.42,0.0,173.99,1287.1,417.15,Free State,In-store
+ORD01180,2025-11-16,C0008,P009,Water Bottle,Accessories,2,173.9,0.0,133.2,347.8,81.4,Eastern Cape,Online
+ORD01181,2025-04-22,C0181,P005,Office Chair,Furniture,3,2794.79,0.0,1540.98,8384.37,3761.43,Gauteng,Online
+ORD01182,2025-05-09,C0080,P003,Keyboard,Electronics,1,475.85,0.0,347.2,475.85,128.65,Gauteng,In-store
+ORD01183,2025-03-15,C0243,P012,Desk Lamp,Furniture,1,485.12,0.05,295.48,460.86,165.38,KwaZulu-Natal,Online
+ORD01184,2025-12-14,C0155,P011,Headphones,Electronics,1,1011.43,0.0,800.16,1011.43,211.27,Free State,In-store
+ORD01185,2025-03-30,C0103,P010,Backpack,Accessories,1,681.66,0.15,400.53,579.41,178.88,KwaZulu-Natal,Online
+ORD01186,2025-08-02,C0237,P009,Water Bottle,Accessories,1,174.16,0.0,139.38,174.16,34.78,Free State,Online
+ORD01187,2025-07-12,C0184,P007,Notebook Pack,Stationery,1,87.64,0.0,60.12,87.64,27.52,Eastern Cape,In-store
+ORD01188,2025-08-07,C0216,P008,Printer Paper,Stationery,1,101.69,0.0,71.28,101.69,30.41,Gauteng,Online
+ORD01189,2025-11-11,C0151,P005,Office Chair,Furniture,3,2743.15,0.05,1968.59,7817.98,1912.21,Gauteng,In-store
+ORD01190,2025-03-06,C0028,P007,Notebook Pack,Stationery,2,88.58,0.0,61.11,177.16,54.94,Gauteng,Online
+ORD01191,2025-05-19,C0170,P011,Headphones,Electronics,1,998.93,0.05,701.92,948.98,247.06,Gauteng,Online
+ORD01192,2025-10-27,C0254,P011,Headphones,Electronics,2,980.64,0.1,676.04,1765.15,413.07,Western Cape,Online
+ORD01193,2025-12-12,C0004,P011,Headphones,Electronics,3,921.26,0.0,752.74,2763.78,505.56,Eastern Cape,Online
+ORD01194,2025-02-28,C0105,P002,Wireless Mouse,Electronics,1,234.84,0.05,135.3,223.1,87.8,Gauteng,In-store
+ORD01195,2025-01-13,C0095,P009,Water Bottle,Accessories,1,169.11,0.0,111.48,169.11,57.63,Western Cape,In-store
+ORD01196,2025-11-10,C0012,P011,Headphones,Electronics,1,892.73,0.05,526.25,848.09,321.84,Western Cape,Online
+ORD01197,2025-12-03,C0149,P004,Monitor,Electronics,1,3223.9,0.1,2187.62,2901.51,713.89,KwaZulu-Natal,Online
+ORD01198,2025-10-29,C0238,P008,Printer Paper,Stationery,1,107.99,0.0,82.72,107.99,25.27,Eastern Cape,In-store
+ORD01199,2025-03-17,C0018,P001,Laptop,Electronics,1,12278.86,0.0,8678.03,12278.86,3600.83,Free State,In-store
+ORD01200,2025-01-22,C0082,P006,Desk,Furniture,5,4349.9,0.0,2717.66,21749.5,8161.2,KwaZulu-Natal,Online
